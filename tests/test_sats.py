@@ -44,6 +44,19 @@ class TestAeroplane:
         assert p1 == p2
         assert p1 != p3
 
+    def test_aeroplane_comparison_methods(self):
+        """Проверка явных методов сравнения по скорости и высоте."""
+        p1 = Aeroplane("1", "A", "USA", 100.0, 5000.0)
+        p2 = Aeroplane("2", "B", "USA", 200.0, 10000.0)
+
+        # Сравнение по скорости
+        assert p2.is_faster_than(p1) is True
+        assert p1.is_faster_than(p2) is False
+
+        # Сравнение по высоте
+        assert p2.is_higher_than(p1) is True
+        assert p1.is_higher_than(p2) is False
+
 
 class TestJSONStorage:
     """Тесты для класса JSONStorage."""
@@ -169,6 +182,7 @@ class TestMainInteraction:
         assert "Найдено самолетов: 1" in captured.out
         assert "Данные успешно сохранены" in captured.out
         assert "ТОП 1" in captured.out
+
 
 def test_user_interaction_invalid_country(monkeypatch, capsys):
     """Проверка обработки ошибки при вводе неверной страны."""

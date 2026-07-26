@@ -41,7 +41,7 @@ class Aeroplane:
     def altitude(self) -> float:
         return self._altitude
 
-    # Методы сравнения по высоте полета
+    # Методы сравнения по высоте полета (для сортировки)
     def __lt__(self, other: "Aeroplane") -> bool:
         if not isinstance(other, Aeroplane):
             return NotImplemented
@@ -71,6 +71,18 @@ class Aeroplane:
         if not isinstance(other, Aeroplane):
             return NotImplemented
         return self.icao24 != other.icao24
+
+    def is_faster_than(self, other: "Aeroplane") -> bool:
+        """Проверяет, летит ли этот самолет быстрее другого."""
+        if not isinstance(other, Aeroplane):
+            return NotImplemented
+        return self.velocity > other.velocity
+
+    def is_higher_than(self, other: "Aeroplane") -> bool:
+        """Проверяет, летит ли этот самолет выше другого."""
+        if not isinstance(other, Aeroplane):
+            return NotImplemented
+        return self.altitude > other.altitude
 
     def __repr__(self) -> str:
         return (
