@@ -1,5 +1,7 @@
 import json
 import os
+import tempfile
+import shutil
 from abc import ABC, abstractmethod
 from typing import List
 from src.aeroplane import Aeroplane
@@ -78,7 +80,7 @@ class JSONStorage(BaseStorage):
         ]
 
     def _save(self, planes: List[Aeroplane]) -> None:
-        """Сохранить список самолетов в JSON-файл."""
+        """Сохранить список самолетов в JSON-файл (атомарная запись)."""
         data = [
             {
                 "icao24": p.icao24,
@@ -89,5 +91,21 @@ class JSONStorage(BaseStorage):
             }
             for p in planes
         ]
-        with open(self.filename, "w", encoding="utf-8") as f:
-            json.dump(data, f, indent=4, ensure_ascii=False)
+
+        # Создаем временный файл в той же директории
+        fd, tmp_path = tempfile.mkstemp(
+            suffix=".tmp",
+            dir=os.path.dirname(os.path.abspath(self.filename))
+        )
+
+        try:
+            with os.fdopen(fd, "w", encoding="utf-8") as tmp_file:
+                json.dump(data, tmp_file, indent=4, ensure_ascii=False)
+
+            # Атомарно заменяем старый файл новым
+            shutil.move(tmp_path, self.filename)
+        except Exception:
+            # Если что-то пошло не так, удаляем временный файл
+            if os.path.exists(tmp_path):
+                os.remove(tmp_path)
+            raise

@@ -96,5 +96,7 @@ class AeroplanesAPI(BaseAPI):
 
         except requests.exceptions.RequestException as e:
             raise ConnectionError(f"Ошибка сети при запросе к API: {e}")
+        except ValueError:
+            raise  # Пробрасываем ValueError дальше без изменений
         except Exception as e:
             raise RuntimeError(f"Непредвиденная ошибка: {e}")
