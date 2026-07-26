@@ -10,14 +10,22 @@ def user_interaction() -> None:
     print("=" * 50)
     print("S.A.T.S - Sky Airplane Tracking System")
     print("=" * 50)
+    print("Введите 'Stop' для выхода из программы в любой момент.")
+    print()
 
-    country_input = input("\nВведите название страны (например, Spain или Germany): ").strip()
+    country_input = input("Введите название страны (например, Spain или Germany): ").strip()
+
+    # Проверка на стоп-слово
+    if country_input.lower() == "stop":
+        print("👋 Программа завершена по запросу пользователя.")
+        return
+
     if not country_input:
         print("❌ Страна не указана. Завершение работы.")
         return
 
     try:
-        print(f"\n Загрузка данных для страны: {country_input}...")
+        print(f"\n🔍 Загрузка данных для страны: {country_input}...")
         aeroplanes = api.get_aeroplanes(country_input)
         print(f"✅ Найдено самолетов: {len(aeroplanes)}")
 
@@ -27,7 +35,13 @@ def user_interaction() -> None:
         print("💾 Данные успешно сохранены в JSON-файл.")
 
         # Топ N по высоте
-        top_n_str = input("\nВведите количество самолетов для вывода в топ N по высоте: ").strip()
+        top_n_str = input(
+            "\nВведите количество самолетов для вывода в топ N по высоте (или 'Stop' для выхода): ").strip()
+
+        if top_n_str.lower() == "stop":
+            print("👋 Программа завершена по запросу пользователя.")
+            return
+
         try:
             top_n = int(top_n_str)
             if top_n <= 0:
@@ -41,7 +55,7 @@ def user_interaction() -> None:
         top_planes = sorted_planes[:top_n]
 
         print(f"\n{'=' * 50}")
-        print(f"🏆 ТОП {top_n} самолетов по высоте")
+        print(f" ТОП {top_n} самолетов по высоте")
         print("=" * 50)
         for i, p in enumerate(top_planes, 1):
             print(
@@ -53,9 +67,13 @@ def user_interaction() -> None:
 
         # Фильтрация по стране регистрации
         filter_country = input(
-            "\n Введите страну регистрации для фильтрации "
-            "(или нажмите Enter, чтобы пропустить): "
+            "\n🔍 Введите страну регистрации для фильтрации "
+            "(или нажмите Enter, чтобы пропустить, или 'Stop' для выхода): "
         ).strip()
+
+        if filter_country.lower() == "stop":
+            print("👋 Программа завершена по запросу пользователя.")
+            return
 
         if filter_country:
             filtered = storage.filter_aeroplanes(filter_country)
