@@ -1,6 +1,4 @@
 import pytest
-import os
-import json
 import unittest.mock as mock
 
 from src.aeroplane import Aeroplane

@@ -39,7 +39,7 @@ pip install requests pytest pytest-cov
 
 2. Запустите программу:
 ```bash
-python src/main.py
+python -m src.main
 ```
 3. Запустите тесты:
 ```bash
@@ -49,6 +49,12 @@ pytest --cov=src tests/
 ## Покрытие тестами
 
 ```bash
+Запуск тестов с отчетом о покрытии
+pytest --cov=src tests/
+
+Запуск тестов с детальным отчетом о покрытии
+pytest --cov=src --cov-report=term-missing tests/
+
 Покрытие кода тестами составляет более 70%.
 ```
 
