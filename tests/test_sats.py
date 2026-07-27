@@ -126,10 +126,19 @@ class TestAPIAdapter:
         assert planes[0].icao24 == "123456"
 
     def test_get_aeroplanes_country_not_found(self, monkeypatch):
-        mock_response = mock.Mock()
-        mock_response.json.return_value = []
-        mock_response.raise_for_status = mock.Mock()
-        monkeypatch.setattr("requests.get", lambda url, **kwargs: mock_response)
+        """Проверка обработки ошибки, если страна не найдена."""
+        # Мок ответа от Nominatim (пустой список)
+        mock_geo_response = mock.Mock()
+        mock_geo_response.json.return_value = []
+        mock_geo_response.raise_for_status = mock.Mock()
+
+        def mock_get(url, **kwargs):
+            if "nominatim" in url:
+                return mock_geo_response
+            # Для OpenSky не должно дойти, но на всякий случай
+            raise RuntimeError("Не должен был быть вызван OpenSky API")
+
+        monkeypatch.setattr("requests.get", mock_get)
 
         api = AeroplanesAPI()
         with pytest.raises(ValueError, match="не найдена"):

@@ -53,6 +53,10 @@ class Aeroplane:
         return self.altitude > other.altitude
 
     def __eq__(self, other: object) -> bool:
+        """
+            Сравнивает самолеты по ICAO24 (уникальному идентификатору борта).
+            Два самолета считаются одним, если у них одинаковый ICAO24.
+        """
         if not isinstance(other, Aeroplane):
             return NotImplemented
         return self.icao24 == other.icao24
@@ -68,6 +72,9 @@ class Aeroplane:
         return self.altitude >= other.altitude
 
     def __ne__(self, other: object) -> bool:
+        """
+            Проверяет неравенство самолетов по ICAO24.
+        """
         if not isinstance(other, Aeroplane):
             return NotImplemented
         return self.icao24 != other.icao24
