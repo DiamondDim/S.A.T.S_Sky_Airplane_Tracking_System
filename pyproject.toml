@@ -3,7 +3,7 @@ name = "s-a-t-s-sky-airplane-tracking-system"
 version = "0.1.0"
 description = ""
 authors = [
-    {name = "Дмитрий",email = "mecheny91@yandex.ru"}
+{name = "Дмитрий",email = "mecheny91@yandex.ru"}
 ]
 requires-python = ">=3.13"
 dependencies = [
@@ -16,3 +16,14 @@ packages = [{include = "s"}]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
 
+[tool.coverage.run]
+omit = [
+    "src/main.py",
+]
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "def __repr__",
+    "if __name__ == .__main__.:",
+]

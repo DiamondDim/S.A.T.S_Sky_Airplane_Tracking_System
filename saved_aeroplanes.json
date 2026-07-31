@@ -40206,5 +40206,3890 @@
         "country": "United States",
         "velocity": 176.91,
         "altitude": 5265.42
+    },
+    {
+        "icao24": "a09283",
+        "callsign": "XAA1084",
+        "country": "United States",
+        "velocity": 181.54,
+        "altitude": 3436.62
+    },
+    {
+        "icao24": "ab5ce4",
+        "callsign": "N831JL",
+        "country": "United States",
+        "velocity": 62.5,
+        "altitude": 3810.0
+    },
+    {
+        "icao24": "a09270",
+        "callsign": "FFL1445",
+        "country": "United States",
+        "velocity": 72.47,
+        "altitude": 579.12
+    },
+    {
+        "icao24": "a2226b",
+        "callsign": "GAQV",
+        "country": "United States",
+        "velocity": 28.74,
+        "altitude": 152.4
+    },
+    {
+        "icao24": "aa8079",
+        "callsign": "N776MW",
+        "country": "United States",
+        "velocity": 31.91,
+        "altitude": 289.56
+    },
+    {
+        "icao24": "a8a88b",
+        "callsign": "WUP657",
+        "country": "United States",
+        "velocity": 227.37,
+        "altitude": 13167.36
+    },
+    {
+        "icao24": "adda24",
+        "callsign": "AAL854",
+        "country": "United States",
+        "velocity": 265.22,
+        "altitude": 10675.62
+    },
+    {
+        "icao24": "a03d4e",
+        "callsign": "JPR14",
+        "country": "United States",
+        "velocity": 60.65,
+        "altitude": 1226.82
+    },
+    {
+        "icao24": "a0f4a2",
+        "callsign": "DAL245",
+        "country": "United States",
+        "velocity": 238.38,
+        "altitude": 11346.18
+    },
+    {
+        "icao24": "adda47",
+        "callsign": "N992CD",
+        "country": "United States",
+        "velocity": 3.86,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "c07bc7",
+        "callsign": "WJA1540",
+        "country": "Canada",
+        "velocity": 242.63,
+        "altitude": 12016.74
+    },
+    {
+        "icao24": "a4c592",
+        "callsign": "JBU1408",
+        "country": "United States",
+        "velocity": 229.34,
+        "altitude": 10629.9
+    },
+    {
+        "icao24": "a247df",
+        "callsign": "N246SF",
+        "country": "United States",
+        "velocity": 45.58,
+        "altitude": 929.64
+    },
+    {
+        "icao24": "a3ed69",
+        "callsign": "DAL1224",
+        "country": "United States",
+        "velocity": 262.47,
+        "altitude": 9883.14
+    },
+    {
+        "icao24": "a88d05",
+        "callsign": "N650D",
+        "country": "United States",
+        "velocity": 268.18,
+        "altitude": 8907.78
+    },
+    {
+        "icao24": "a52d5c",
+        "callsign": "N4323Q",
+        "country": "United States",
+        "velocity": 41.06,
+        "altitude": 1684.02
+    },
+    {
+        "icao24": "a724bd",
+        "callsign": "N56BU",
+        "country": "United States",
+        "velocity": 225.85,
+        "altitude": 7010.4
+    },
+    {
+        "icao24": "c0483e",
+        "callsign": "CGBJH",
+        "country": "Canada",
+        "velocity": 98.32,
+        "altitude": 1417.32
+    },
+    {
+        "icao24": "a9527f",
+        "callsign": "N70CZ",
+        "country": "United States",
+        "velocity": 210.7,
+        "altitude": 13754.1
+    },
+    {
+        "icao24": "a39d9b",
+        "callsign": "DAL2105",
+        "country": "United States",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "ae74af",
+        "callsign": "21227",
+        "country": "United States",
+        "velocity": 60.78,
+        "altitude": 502.92
+    },
+    {
+        "icao24": "a2ba55",
+        "callsign": "N275PA",
+        "country": "United States",
+        "velocity": 55.07,
+        "altitude": 1051.56
+    },
+    {
+        "icao24": "c2b0a3",
+        "callsign": "CBRA51",
+        "country": "Canada",
+        "velocity": 130.15,
+        "altitude": 2255.52
+    },
+    {
+        "icao24": "a4b1fe",
+        "callsign": "KAP235",
+        "country": "United States",
+        "velocity": 82.53,
+        "altitude": 601.98
+    },
+    {
+        "icao24": "a4d907",
+        "callsign": "NDU11",
+        "country": "United States",
+        "velocity": 41.97,
+        "altitude": 1783.08
+    },
+    {
+        "icao24": "a63a8c",
+        "callsign": "N500GF",
+        "country": "United States",
+        "velocity": 265.39,
+        "altitude": 12588.24
+    },
+    {
+        "icao24": "a53fa0",
+        "callsign": "N4371F",
+        "country": "United States",
+        "velocity": 75.0,
+        "altitude": 2011.68
+    },
+    {
+        "icao24": "a28fb4",
+        "callsign": "N264V",
+        "country": "United States",
+        "velocity": 283.13,
+        "altitude": 10447.02
+    },
+    {
+        "icao24": "a59601",
+        "callsign": "UAL345",
+        "country": "United States",
+        "velocity": 235.45,
+        "altitude": 12915.9
+    },
+    {
+        "icao24": "a59610",
+        "callsign": "N4591K",
+        "country": "United States",
+        "velocity": 73.08,
+        "altitude": 1379.22
+    },
+    {
+        "icao24": "a724e7",
+        "callsign": "N56DL",
+        "country": "United States",
+        "velocity": 193.47,
+        "altitude": 14165.58
+    },
+    {
+        "icao24": "a9fd11",
+        "callsign": "N7425T",
+        "country": "United States",
+        "velocity": 42.2,
+        "altitude": 1524.0
+    },
+    {
+        "icao24": "c033af",
+        "callsign": "CFTOW",
+        "country": "Canada",
+        "velocity": 147.94,
+        "altitude": 5303.52
+    },
+    {
+        "icao24": "c033a9",
+        "callsign": "CFTOQ",
+        "country": "Canada",
+        "velocity": 127.02,
+        "altitude": 5074.92
+    },
+    {
+        "icao24": "a27ccc",
+        "callsign": "N26BQ",
+        "country": "United States",
+        "velocity": 57.42,
+        "altitude": 525.78
+    },
+    {
+        "icao24": "c046f7",
+        "callsign": "WJA263",
+        "country": "Canada",
+        "velocity": 94.62,
+        "altitude": 548.64
+    },
+    {
+        "icao24": "a27cb4",
+        "callsign": "N26AR",
+        "country": "United States",
+        "velocity": 131.28,
+        "altitude": 6812.28
+    },
+    {
+        "icao24": "a4fa80",
+        "callsign": "N42NP",
+        "country": "United States",
+        "velocity": 61.22,
+        "altitude": 487.68
+    },
+    {
+        "icao24": "a4d97e",
+        "callsign": "SKW3055",
+        "country": "United States",
+        "velocity": 186.8,
+        "altitude": 7505.7
+    },
+    {
+        "icao24": "3e8b41",
+        "callsign": "GAF111",
+        "country": "Germany",
+        "velocity": 211.32,
+        "altitude": 9144.0
+    },
+    {
+        "icao24": "a7cfb7",
+        "callsign": "EDV5077",
+        "country": "United States",
+        "velocity": 202.62,
+        "altitude": 4427.22
+    },
+    {
+        "icao24": "a2cce4",
+        "callsign": "GPD28",
+        "country": "United States",
+        "velocity": 137.73,
+        "altitude": 2354.58
+    },
+    {
+        "icao24": "c07e33",
+        "callsign": "ACA210",
+        "country": "Canada",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a40cd9",
+        "callsign": "FFT2144",
+        "country": "United States",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "c06b29",
+        "callsign": "CGOPC",
+        "country": "Canada",
+        "velocity": 59.99,
+        "altitude": 2743.2
+    },
+    {
+        "icao24": "a7cfd9",
+        "callsign": "N602N",
+        "country": "United States",
+        "velocity": 62.66,
+        "altitude": 396.24
+    },
+    {
+        "icao24": "a57030",
+        "callsign": "N45EJ",
+        "country": "United States",
+        "velocity": 244.31,
+        "altitude": 8343.9
+    },
+    {
+        "icao24": "c048f8",
+        "callsign": "TXH5743",
+        "country": "Canada",
+        "velocity": 0.13,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "c035d4",
+        "callsign": "JZA764",
+        "country": "Canada",
+        "velocity": 224.31,
+        "altitude": 11704.32
+    },
+    {
+        "icao24": "a64cdb",
+        "callsign": "DAL389",
+        "country": "United States",
+        "velocity": 212.42,
+        "altitude": 8168.64
+    },
+    {
+        "icao24": "a96601",
+        "callsign": "N70413",
+        "country": "United States",
+        "velocity": 52.39,
+        "altitude": 990.6
+    },
+    {
+        "icao24": "abadf9",
+        "callsign": "SWA1956",
+        "country": "United States",
+        "velocity": 204.83,
+        "altitude": 12077.7
+    },
+    {
+        "icao24": "a9ea61",
+        "callsign": "N738SP",
+        "country": "United States",
+        "velocity": 45.89,
+        "altitude": 358.14
+    },
+    {
+        "icao24": "ad9df4",
+        "callsign": "LYM5799",
+        "country": "United States",
+        "velocity": 106.08,
+        "altitude": 1226.82
+    },
+    {
+        "icao24": "a61949",
+        "callsign": "UAL2807",
+        "country": "United States",
+        "velocity": 136.67,
+        "altitude": 2758.44
+    },
+    {
+        "icao24": "a9ea5d",
+        "callsign": "SKW4288",
+        "country": "United States",
+        "velocity": 192.78,
+        "altitude": 7002.78
+    },
+    {
+        "icao24": "ab048d",
+        "callsign": "DAL207",
+        "country": "United States",
+        "velocity": 160.22,
+        "altitude": 3154.68
+    },
+    {
+        "icao24": "a39e0c",
+        "callsign": "ENY3872",
+        "country": "United States",
+        "velocity": 6.43,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a9c99a",
+        "callsign": "N73KG",
+        "country": "United States",
+        "velocity": 43.24,
+        "altitude": 906.78
+    },
+    {
+        "icao24": "c01040",
+        "callsign": "ACA303",
+        "country": "Canada",
+        "velocity": 219.28,
+        "altitude": 12656.82
+    },
+    {
+        "icao24": "a248b4",
+        "callsign": "N2460U",
+        "country": "United States",
+        "velocity": 44.81,
+        "altitude": 1394.46
+    },
+    {
+        "icao24": "a8469e",
+        "callsign": "QXE2117",
+        "country": "United States",
+        "velocity": 218.03,
+        "altitude": 7970.52
+    },
+    {
+        "icao24": "c02334",
+        "callsign": "CFNIP",
+        "country": "Canada",
+        "velocity": 53.18,
+        "altitude": 2118.36
+    },
+    {
+        "icao24": "aa812e",
+        "callsign": "N776VB",
+        "country": "United States",
+        "velocity": 77.45,
+        "altitude": 1546.86
+    },
+    {
+        "icao24": "a2bb04",
+        "callsign": "N275WA",
+        "country": "United States",
+        "velocity": 55.75,
+        "altitude": 777.24
+    },
+    {
+        "icao24": "a248ed",
+        "callsign": "N2462F",
+        "country": "United States",
+        "velocity": 56.77,
+        "altitude": 868.68
+    },
+    {
+        "icao24": "8015a8",
+        "callsign": "AIC144",
+        "country": "India",
+        "velocity": 260.9,
+        "altitude": 9144.0
+    },
+    {
+        "icao24": "a0e2eb",
+        "callsign": "N15601",
+        "country": "United States",
+        "velocity": 60.08,
+        "altitude": 1379.22
+    },
+    {
+        "icao24": "a9b69d",
+        "callsign": "N725FA",
+        "country": "United States",
+        "velocity": 54.22,
+        "altitude": 647.7
+    },
+    {
+        "icao24": "aae2d9",
+        "callsign": "N800LB",
+        "country": "United States",
+        "velocity": 284.68,
+        "altitude": 11269.98
+    },
+    {
+        "icao24": "3c4ad9",
+        "callsign": "DLH492",
+        "country": "Germany",
+        "velocity": 239.93,
+        "altitude": 11178.54
+    },
+    {
+        "icao24": "a39da6",
+        "callsign": "N332EE",
+        "country": "United States",
+        "velocity": 184.94,
+        "altitude": 5029.2
+    },
+    {
+        "icao24": "a9a2c7",
+        "callsign": "N72SD",
+        "country": "United States",
+        "velocity": 76.54,
+        "altitude": 2667.0
+    },
+    {
+        "icao24": "a8de7d",
+        "callsign": "DAL2274",
+        "country": "United States",
+        "velocity": 0.45,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a23754",
+        "callsign": "N2419L",
+        "country": "United States",
+        "velocity": 52.17,
+        "altitude": 601.98
+    },
+    {
+        "icao24": "a9b5ed",
+        "callsign": "N7248W",
+        "country": "United States",
+        "velocity": 76.65,
+        "altitude": 1363.98
+    },
+    {
+        "icao24": "ad4395",
+        "callsign": "DAL2577",
+        "country": "United States",
+        "velocity": 172.66,
+        "altitude": 3307.08
+    },
+    {
+        "icao24": "ac1076",
+        "callsign": "AAL93",
+        "country": "United States",
+        "velocity": 250.89,
+        "altitude": 11917.68
+    },
+    {
+        "icao24": "a5e709",
+        "callsign": "N48JA",
+        "country": "United States",
+        "velocity": 43.52,
+        "altitude": 762.0
+    },
+    {
+        "icao24": "a1179b",
+        "callsign": "N17HZ",
+        "country": "United States",
+        "velocity": 51.06,
+        "altitude": 1379.22
+    },
+    {
+        "icao24": "ad438d",
+        "callsign": "ASA34",
+        "country": "United States",
+        "velocity": 4.63,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a34439",
+        "callsign": "N3098H",
+        "country": "United States",
+        "velocity": 67.67,
+        "altitude": 3261.36
+    },
+    {
+        "icao24": "aaf5b1",
+        "callsign": "DAL193",
+        "country": "United States",
+        "velocity": 233.57,
+        "altitude": 11910.06
+    },
+    {
+        "icao24": "44007c",
+        "callsign": "AUA51",
+        "country": "Austria",
+        "velocity": 255.74,
+        "altitude": 11948.16
+    },
+    {
+        "icao24": "a2599d",
+        "callsign": "N250XT",
+        "country": "United States",
+        "velocity": 54.65,
+        "altitude": 807.72
+    },
+    {
+        "icao24": "c07b05",
+        "callsign": "ACA598",
+        "country": "Canada",
+        "velocity": 183.45,
+        "altitude": 5623.56
+    },
+    {
+        "icao24": "ab274c",
+        "callsign": "KOW818",
+        "country": "United States",
+        "velocity": 59.93,
+        "altitude": 327.66
+    },
+    {
+        "icao24": "c2b02b",
+        "callsign": "CBRA55",
+        "country": "Canada",
+        "velocity": 62.86,
+        "altitude": 4739.64
+    },
+    {
+        "icao24": "ac4749",
+        "callsign": "N890WA",
+        "country": "United States",
+        "velocity": 146.13,
+        "altitude": 7338.06
+    },
+    {
+        "icao24": "3c4a06",
+        "callsign": "DLH468",
+        "country": "Germany",
+        "velocity": 262.66,
+        "altitude": 12016.74
+    },
+    {
+        "icao24": "c0205c",
+        "callsign": "Unknown",
+        "country": "Canada",
+        "velocity": 115.3,
+        "altitude": 3703.32
+    },
+    {
+        "icao24": "440060",
+        "callsign": "AUA41",
+        "country": "Austria",
+        "velocity": 233.5,
+        "altitude": 11590.02
+    },
+    {
+        "icao24": "c0337d",
+        "callsign": "MAL8067",
+        "country": "Canada",
+        "velocity": 56.2,
+        "altitude": 937.26
+    },
+    {
+        "icao24": "c0204f",
+        "callsign": "NOJ23",
+        "country": "Canada",
+        "velocity": 142.46,
+        "altitude": 2956.56
+    },
+    {
+        "icao24": "ac7aa9",
+        "callsign": "DAL1082",
+        "country": "United States",
+        "velocity": 123.78,
+        "altitude": 2598.42
+    },
+    {
+        "icao24": "ad6755",
+        "callsign": "ASA1572",
+        "country": "United States",
+        "velocity": 129.02,
+        "altitude": 1211.58
+    },
+    {
+        "icao24": "a1bcf5",
+        "callsign": "N2108C",
+        "country": "United States",
+        "velocity": 46.27,
+        "altitude": 906.78
+    },
+    {
+        "icao24": "c04681",
+        "callsign": "ASP846",
+        "country": "Canada",
+        "velocity": 100.09,
+        "altitude": 914.4
+    },
+    {
+        "icao24": "a005b3",
+        "callsign": "N100LE",
+        "country": "United States",
+        "velocity": 55.94,
+        "altitude": 2339.34
+    },
+    {
+        "icao24": "a8431a",
+        "callsign": "SKW6041",
+        "country": "United States",
+        "velocity": 208.98,
+        "altitude": 9707.88
+    },
+    {
+        "icao24": "abbe7b",
+        "callsign": "JRE856",
+        "country": "United States",
+        "velocity": 183.62,
+        "altitude": 5958.84
+    },
+    {
+        "icao24": "a3539d",
+        "callsign": "SKW4114",
+        "country": "United States",
+        "velocity": 256.94,
+        "altitude": 11346.18
+    },
+    {
+        "icao24": "c03372",
+        "callsign": "MAL8059",
+        "country": "Canada",
+        "velocity": 147.5,
+        "altitude": 6667.5
+    },
+    {
+        "icao24": "aa3ae9",
+        "callsign": "UAL543",
+        "country": "United States",
+        "velocity": 3.86,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "44001e",
+        "callsign": "AUA55",
+        "country": "Austria",
+        "velocity": 218.6,
+        "altitude": 11849.1
+    },
+    {
+        "icao24": "a39b03",
+        "callsign": "N331RF",
+        "country": "United States",
+        "velocity": 70.48,
+        "altitude": 4015.74
+    },
+    {
+        "icao24": "a5e31c",
+        "callsign": "LXJ479",
+        "country": "United States",
+        "velocity": 281.06,
+        "altitude": 13121.64
+    },
+    {
+        "icao24": "a03b67",
+        "callsign": "DAL2155",
+        "country": "United States",
+        "velocity": 129.2,
+        "altitude": 1104.9
+    },
+    {
+        "icao24": "a6032d",
+        "callsign": "LXJ487",
+        "country": "United States",
+        "velocity": 216.13,
+        "altitude": 13807.44
+    },
+    {
+        "icao24": "a97608",
+        "callsign": "ASA1776",
+        "country": "United States",
+        "velocity": 262.57,
+        "altitude": 11148.06
+    },
+    {
+        "icao24": "a28e0a",
+        "callsign": "MXY2559",
+        "country": "United States",
+        "velocity": 108.78,
+        "altitude": 1546.86
+    },
+    {
+        "icao24": "c0331b",
+        "callsign": "CFTJE",
+        "country": "Canada",
+        "velocity": 79.51,
+        "altitude": 2903.22
+    },
+    {
+        "icao24": "c0464c",
+        "callsign": "CGAQD",
+        "country": "Canada",
+        "velocity": 58.67,
+        "altitude": 906.78
+    },
+    {
+        "icao24": "a1be10",
+        "callsign": "RPA5674",
+        "country": "United States",
+        "velocity": 72.57,
+        "altitude": 121.92
+    },
+    {
+        "icao24": "a41e2c",
+        "callsign": "UAL1875",
+        "country": "United States",
+        "velocity": 234.07,
+        "altitude": 10683.24
+    },
+    {
+        "icao24": "aa9093",
+        "callsign": "AAL221",
+        "country": "United States",
+        "velocity": 241.44,
+        "altitude": 12062.46
+    },
+    {
+        "icao24": "a03b6d",
+        "callsign": "DAL2156",
+        "country": "United States",
+        "velocity": 0.06,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a615d0",
+        "callsign": "SWA3743",
+        "country": "United States",
+        "velocity": 271.58,
+        "altitude": 9311.64
+    },
+    {
+        "icao24": "a3c8c0",
+        "callsign": "N343DB",
+        "country": "United States",
+        "velocity": 68.35,
+        "altitude": 754.38
+    },
+    {
+        "icao24": "a41e94",
+        "callsign": "UAL1732",
+        "country": "United States",
+        "velocity": 1.29,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a9b357",
+        "callsign": "TDY1738",
+        "country": "United States",
+        "velocity": 113.13,
+        "altitude": 5158.74
+    },
+    {
+        "icao24": "a3c8cb",
+        "callsign": "DAL1151",
+        "country": "United States",
+        "velocity": 149.16,
+        "altitude": 1905.0
+    },
+    {
+        "icao24": "a0f2f5",
+        "callsign": "KAP85",
+        "country": "United States",
+        "velocity": 59.66,
+        "altitude": 419.1
+    },
+    {
+        "icao24": "a88b46",
+        "callsign": "N65KD",
+        "country": "United States",
+        "velocity": 42.82,
+        "altitude": 1005.84
+    },
+    {
+        "icao24": "a00761",
+        "callsign": "N1002Q",
+        "country": "United States",
+        "velocity": 86.58,
+        "altitude": 1821.18
+    },
+    {
+        "icao24": "a12710",
+        "callsign": "UAL1330",
+        "country": "United States",
+        "velocity": 222.4,
+        "altitude": 11049.0
+    },
+    {
+        "icao24": "89617b",
+        "callsign": "UAE232",
+        "country": "United Arab Emirates",
+        "velocity": 256.69,
+        "altitude": 9776.46
+    },
+    {
+        "icao24": "a842e7",
+        "callsign": "QXE2249",
+        "country": "United States",
+        "velocity": 234.12,
+        "altitude": 11414.76
+    },
+    {
+        "icao24": "a8a5bb",
+        "callsign": "N65620",
+        "country": "United States",
+        "velocity": 36.82,
+        "altitude": 243.84
+    },
+    {
+        "icao24": "adb656",
+        "callsign": "AAL3022",
+        "country": "United States",
+        "velocity": 143.02,
+        "altitude": 2194.56
+    },
+    {
+        "icao24": "a1270f",
+        "callsign": "UAL2463",
+        "country": "United States",
+        "velocity": 231.52,
+        "altitude": 9022.08
+    },
+    {
+        "icao24": "c044a6",
+        "callsign": "CFZZX",
+        "country": "Canada",
+        "velocity": 65.24,
+        "altitude": 2880.36
+    },
+    {
+        "icao24": "a0f428",
+        "callsign": "UAL945",
+        "country": "United States",
+        "velocity": 279.03,
+        "altitude": 10469.88
+    },
+    {
+        "icao24": "a8ee32",
+        "callsign": "N6749L",
+        "country": "United States",
+        "velocity": 85.64,
+        "altitude": 1516.38
+    },
+    {
+        "icao24": "ab2855",
+        "callsign": "DAL183",
+        "country": "United States",
+        "velocity": 232.08,
+        "altitude": 11940.54
+    },
+    {
+        "icao24": "a77dae",
+        "callsign": "DAL429",
+        "country": "United States",
+        "velocity": 281.04,
+        "altitude": 10568.94
+    },
+    {
+        "icao24": "440184",
+        "callsign": "AUA3VG",
+        "country": "Austria",
+        "velocity": 240.27,
+        "altitude": 12534.9
+    },
+    {
+        "icao24": "a7bb77",
+        "callsign": "DAL356",
+        "country": "United States",
+        "velocity": 234.15,
+        "altitude": 11018.52
+    },
+    {
+        "icao24": "a3b757",
+        "callsign": "N339B",
+        "country": "United States",
+        "velocity": 178.84,
+        "altitude": 4038.6
+    },
+    {
+        "icao24": "44012f",
+        "callsign": "AUA1401",
+        "country": "Austria",
+        "velocity": 165.83,
+        "altitude": 3223.26
+    },
+    {
+        "icao24": "a126c4",
+        "callsign": "UAL1538",
+        "country": "United States",
+        "velocity": 207.81,
+        "altitude": 10972.8
+    },
+    {
+        "icao24": "a5d165",
+        "callsign": "EJA474",
+        "country": "United States",
+        "velocity": 223.59,
+        "altitude": 9776.46
+    },
+    {
+        "icao24": "a3b79c",
+        "callsign": "DAL853",
+        "country": "United States",
+        "velocity": 232.51,
+        "altitude": 10835.64
+    },
+    {
+        "icao24": "a1bf3a",
+        "callsign": "SWA4863",
+        "country": "United States",
+        "velocity": 181.2,
+        "altitude": 3139.44
+    },
+    {
+        "icao24": "a8a712",
+        "callsign": "N657DM",
+        "country": "United States",
+        "velocity": 182.02,
+        "altitude": 7597.14
+    },
+    {
+        "icao24": "a379d3",
+        "callsign": "DAL1731",
+        "country": "United States",
+        "velocity": 5.4,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "ac4818",
+        "callsign": "N8903C",
+        "country": "United States",
+        "velocity": 53.22,
+        "altitude": 845.82
+    },
+    {
+        "icao24": "c04788",
+        "callsign": "GLR9652",
+        "country": "Canada",
+        "velocity": 133.11,
+        "altitude": 7117.08
+    },
+    {
+        "icao24": "abbf11",
+        "callsign": "EJA856",
+        "country": "United States",
+        "velocity": 216.29,
+        "altitude": 12382.5
+    },
+    {
+        "icao24": "ad79e8",
+        "callsign": "ASA413",
+        "country": "United States",
+        "velocity": 110.98,
+        "altitude": 1371.6
+    },
+    {
+        "icao24": "c04738",
+        "callsign": "CJT2384",
+        "country": "Canada",
+        "velocity": 264.14,
+        "altitude": 11148.06
+    },
+    {
+        "icao24": "a3c9e2",
+        "callsign": "EJA343",
+        "country": "United States",
+        "velocity": 159.92,
+        "altitude": 4404.36
+    },
+    {
+        "icao24": "a9649a",
+        "callsign": "NDU4M",
+        "country": "United States",
+        "velocity": 57.65,
+        "altitude": 746.76
+    },
+    {
+        "icao24": "ac20a1",
+        "callsign": "SWA2761",
+        "country": "United States",
+        "velocity": 72.79,
+        "altitude": 190.5
+    },
+    {
+        "icao24": "c04708",
+        "callsign": "CGAXJ",
+        "country": "Canada",
+        "velocity": 68.45,
+        "altitude": 594.36
+    },
+    {
+        "icao24": "adc9db",
+        "callsign": "N988LE",
+        "country": "United States",
+        "velocity": 71.02,
+        "altitude": 502.92
+    },
+    {
+        "icao24": "ad9ac9",
+        "callsign": "JBU1487",
+        "country": "United States",
+        "velocity": 224.9,
+        "altitude": 10134.6
+    },
+    {
+        "icao24": "ac212d",
+        "callsign": "SWA1876",
+        "country": "United States",
+        "velocity": 211.03,
+        "altitude": 10340.34
+    },
+    {
+        "icao24": "aaf46e",
+        "callsign": "N80499",
+        "country": "United States",
+        "velocity": 54.66,
+        "altitude": 1226.82
+    },
+    {
+        "icao24": "a04edb",
+        "callsign": "AAL1583",
+        "country": "United States",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a12861",
+        "callsign": "Unknown",
+        "country": "United States",
+        "velocity": 240.13,
+        "altitude": 11247.12
+    },
+    {
+        "icao24": "c07b3f",
+        "callsign": "QUE40",
+        "country": "Canada",
+        "velocity": 133.99,
+        "altitude": 7818.12
+    },
+    {
+        "icao24": "ab148b",
+        "callsign": "ASA317",
+        "country": "United States",
+        "velocity": 181.52,
+        "altitude": 8237.22
+    },
+    {
+        "icao24": "344305",
+        "callsign": "IBE03SY",
+        "country": "Spain",
+        "velocity": 222.78,
+        "altitude": 11887.2
+    },
+    {
+        "icao24": "c032f9",
+        "callsign": "RNGR54",
+        "country": "Canada",
+        "velocity": 42.71,
+        "altitude": 403.86
+    },
+    {
+        "icao24": "a4c3e4",
+        "callsign": "GTI7138",
+        "country": "United States",
+        "velocity": 260.89,
+        "altitude": 9441.18
+    },
+    {
+        "icao24": "a7cf75",
+        "callsign": "N602J",
+        "country": "United States",
+        "velocity": 59.65,
+        "altitude": 411.48
+    },
+    {
+        "icao24": "c045f1",
+        "callsign": "WJA37",
+        "country": "Canada",
+        "velocity": 217.15,
+        "altitude": 11879.58
+    },
+    {
+        "icao24": "a36847",
+        "callsign": "N319AG",
+        "country": "United States",
+        "velocity": 30.57,
+        "altitude": 388.62
+    },
+    {
+        "icao24": "a03be9",
+        "callsign": "N114JT",
+        "country": "United States",
+        "velocity": 58.93,
+        "altitude": 381.0
+    },
+    {
+        "icao24": "ad341e",
+        "callsign": "N95UP",
+        "country": "United States",
+        "velocity": 194.28,
+        "altitude": 12961.62
+    },
+    {
+        "icao24": "a5d65a",
+        "callsign": "N4752Q",
+        "country": "United States",
+        "velocity": 67.7,
+        "altitude": 1371.6
+    },
+    {
+        "icao24": "c012ae",
+        "callsign": "RS426",
+        "country": "Canada",
+        "velocity": 156.68,
+        "altitude": 4663.44
+    },
+    {
+        "icao24": "a6099c",
+        "callsign": "N48868",
+        "country": "United States",
+        "velocity": 30.97,
+        "altitude": 297.18
+    },
+    {
+        "icao24": "ac144e",
+        "callsign": "CAP2147",
+        "country": "United States",
+        "velocity": 45.89,
+        "altitude": 640.08
+    },
+    {
+        "icao24": "a6f643",
+        "callsign": "GJS4439",
+        "country": "United States",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a2004b",
+        "callsign": "N228SB",
+        "country": "United States",
+        "velocity": 210.26,
+        "altitude": 12931.14
+    },
+    {
+        "icao24": "a9560d",
+        "callsign": "N700RH",
+        "country": "United States",
+        "velocity": 58.64,
+        "altitude": 289.56
+    },
+    {
+        "icao24": "a4400d",
+        "callsign": "MVK91",
+        "country": "United States",
+        "velocity": 33.47,
+        "altitude": 1478.28
+    },
+    {
+        "icao24": "aa2dcc",
+        "callsign": "NDU55",
+        "country": "United States",
+        "velocity": 41.42,
+        "altitude": 1653.54
+    },
+    {
+        "icao24": "a4fcb3",
+        "callsign": "N420MA",
+        "country": "United States",
+        "velocity": 112.86,
+        "altitude": 6972.3
+    },
+    {
+        "icao24": "a5731f",
+        "callsign": "N450LJ",
+        "country": "United States",
+        "velocity": 274.28,
+        "altitude": 13197.84
+    },
+    {
+        "icao24": "aa8418",
+        "callsign": "GLT777",
+        "country": "United States",
+        "velocity": 180.99,
+        "altitude": 10287.0
+    },
+    {
+        "icao24": "a1909c",
+        "callsign": "N20KS",
+        "country": "United States",
+        "velocity": 95.85,
+        "altitude": 9883.14
+    },
+    {
+        "icao24": "a4c98f",
+        "callsign": "JBU32",
+        "country": "United States",
+        "velocity": 87.55,
+        "altitude": 838.2
+    },
+    {
+        "icao24": "a88fbc",
+        "callsign": "N65045",
+        "country": "United States",
+        "velocity": 3.34,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "3c5b31",
+        "callsign": "OCN642",
+        "country": "Germany",
+        "velocity": 237.68,
+        "altitude": 11292.84
+    },
+    {
+        "icao24": "a76fe9",
+        "callsign": "ASA1325",
+        "country": "United States",
+        "velocity": 1.54,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "c00088",
+        "callsign": "CNK381",
+        "country": "Canada",
+        "velocity": 0.45,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a01b5c",
+        "callsign": "DAL845",
+        "country": "United States",
+        "velocity": 178.27,
+        "altitude": 12077.7
+    },
+    {
+        "icao24": "a93061",
+        "callsign": "N691W",
+        "country": "United States",
+        "velocity": 31.29,
+        "altitude": 83.82
+    },
+    {
+        "icao24": "a0e5f2",
+        "callsign": "N157U",
+        "country": "United States",
+        "velocity": 47.93,
+        "altitude": 1996.44
+    },
+    {
+        "icao24": "a8107b",
+        "callsign": "N619DC",
+        "country": "United States",
+        "velocity": 86.11,
+        "altitude": 1882.14
+    },
+    {
+        "icao24": "c038a9",
+        "callsign": "CFVLW",
+        "country": "Canada",
+        "velocity": 7.2,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a56073",
+        "callsign": "N44560",
+        "country": "United States",
+        "velocity": 67.88,
+        "altitude": 1531.62
+    },
+    {
+        "icao24": "a6e361",
+        "callsign": "DAL400",
+        "country": "United States",
+        "velocity": 262.87,
+        "altitude": 10690.86
+    },
+    {
+        "icao24": "020123",
+        "callsign": "RAM207T",
+        "country": "Morocco",
+        "velocity": 209.92,
+        "altitude": 5349.24
+    },
+    {
+        "icao24": "a93007",
+        "callsign": "SKW4688",
+        "country": "United States",
+        "velocity": 251.76,
+        "altitude": 11955.78
+    },
+    {
+        "icao24": "a95675",
+        "callsign": "N700VM",
+        "country": "United States",
+        "velocity": 102.47,
+        "altitude": 2689.86
+    },
+    {
+        "icao24": "c01333",
+        "callsign": "CFHHA",
+        "country": "Canada",
+        "velocity": 46.85,
+        "altitude": 548.64
+    },
+    {
+        "icao24": "c01336",
+        "callsign": "CFHHD578",
+        "country": "Canada",
+        "velocity": 102.33,
+        "altitude": 5448.3
+    },
+    {
+        "icao24": "ada8d4",
+        "callsign": "N98AJ",
+        "country": "United States",
+        "velocity": 121.05,
+        "altitude": 1805.94
+    },
+    {
+        "icao24": "780a6f",
+        "callsign": "CPA3284",
+        "country": "China",
+        "velocity": 276.08,
+        "altitude": 10035.54
+    },
+    {
+        "icao24": "c02683",
+        "callsign": "CFOPE",
+        "country": "Canada",
+        "velocity": 153.96,
+        "altitude": 8526.78
+    },
+    {
+        "icao24": "a62b88",
+        "callsign": "EJA497",
+        "country": "United States",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "c06cda",
+        "callsign": "WJA577",
+        "country": "Canada",
+        "velocity": 215.36,
+        "altitude": 10751.82
+    },
+    {
+        "icao24": "a4fe58",
+        "callsign": "N42022",
+        "country": "United States",
+        "velocity": 76.79,
+        "altitude": 685.8
+    },
+    {
+        "icao24": "c07fb0",
+        "callsign": "WJA159",
+        "country": "Canada",
+        "velocity": 10.29,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a49b94",
+        "callsign": "N3961F",
+        "country": "United States",
+        "velocity": 40.96,
+        "altitude": 556.26
+    },
+    {
+        "icao24": "a6f5b5",
+        "callsign": "ASA281",
+        "country": "United States",
+        "velocity": 102.4,
+        "altitude": 2072.64
+    },
+    {
+        "icao24": "a19124",
+        "callsign": "N20RC",
+        "country": "United States",
+        "velocity": 222.11,
+        "altitude": 12824.46
+    },
+    {
+        "icao24": "ad3388",
+        "callsign": "PWA951",
+        "country": "United States",
+        "velocity": 194.03,
+        "altitude": 12931.14
+    },
+    {
+        "icao24": "a0847b",
+        "callsign": "N132VA",
+        "country": "United States",
+        "velocity": 63.41,
+        "altitude": 2019.3
+    },
+    {
+        "icao24": "abe075",
+        "callsign": "SWA1713",
+        "country": "United States",
+        "velocity": 159.38,
+        "altitude": 5349.24
+    },
+    {
+        "icao24": "a9db62",
+        "callsign": "N734RD",
+        "country": "United States",
+        "velocity": 40.96,
+        "altitude": 1402.08
+    },
+    {
+        "icao24": "c05a4d",
+        "callsign": "CGIFC",
+        "country": "Canada",
+        "velocity": 64.77,
+        "altitude": 335.28
+    },
+    {
+        "icao24": "c013cc",
+        "callsign": "CFHMX",
+        "country": "Canada",
+        "velocity": 51.66,
+        "altitude": 487.68
+    },
+    {
+        "icao24": "a4eaf5",
+        "callsign": "N416FP",
+        "country": "United States",
+        "velocity": 57.45,
+        "altitude": 2346.96
+    },
+    {
+        "icao24": "a87de9",
+        "callsign": "N6460M",
+        "country": "United States",
+        "velocity": 36.04,
+        "altitude": 487.68
+    },
+    {
+        "icao24": "a69472",
+        "callsign": "N523DV",
+        "country": "United States",
+        "velocity": 115.36,
+        "altitude": 1821.18
+    },
+    {
+        "icao24": "c013d1",
+        "callsign": "NCB4090",
+        "country": "Canada",
+        "velocity": 125.16,
+        "altitude": 6187.44
+    },
+    {
+        "icao24": "c05c0e",
+        "callsign": "WJA613",
+        "country": "Canada",
+        "velocity": 215.52,
+        "altitude": 12062.46
+    },
+    {
+        "icao24": "a359c2",
+        "callsign": "DAL1015",
+        "country": "United States",
+        "velocity": 0.77,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a8372b",
+        "callsign": "N6286M",
+        "country": "United States",
+        "velocity": 43.59,
+        "altitude": 1196.34
+    },
+    {
+        "icao24": "a9dafa",
+        "callsign": "N734M",
+        "country": "United States",
+        "velocity": 3.09,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a466fc",
+        "callsign": "FFT1175",
+        "country": "United States",
+        "velocity": 211.81,
+        "altitude": 12153.9
+    },
+    {
+        "icao24": "a3df0c",
+        "callsign": "ENY3766",
+        "country": "United States",
+        "velocity": 206.91,
+        "altitude": 8778.24
+    },
+    {
+        "icao24": "c00158",
+        "callsign": "ANT524",
+        "country": "Canada",
+        "velocity": 231.77,
+        "altitude": 10934.7
+    },
+    {
+        "icao24": "a8115d",
+        "callsign": "NDU19",
+        "country": "United States",
+        "velocity": 61.79,
+        "altitude": 1661.16
+    },
+    {
+        "icao24": "a5b18a",
+        "callsign": "SKW5071",
+        "country": "United States",
+        "velocity": 208.14,
+        "altitude": 4358.64
+    },
+    {
+        "icao24": "c06df3",
+        "callsign": "PAG377",
+        "country": "Canada",
+        "velocity": 64.16,
+        "altitude": 350.52
+    },
+    {
+        "icao24": "a0983c",
+        "callsign": "N1375C",
+        "country": "United States",
+        "velocity": 58.37,
+        "altitude": 861.06
+    },
+    {
+        "icao24": "a9dc0b",
+        "callsign": "N734XY",
+        "country": "United States",
+        "velocity": 38.49,
+        "altitude": 1104.9
+    },
+    {
+        "icao24": "406832",
+        "callsign": "VIR139W",
+        "country": "United Kingdom",
+        "velocity": 249.69,
+        "altitude": 11978.64
+    },
+    {
+        "icao24": "484f71",
+        "callsign": "KLM677",
+        "country": "Kingdom of the Netherlands",
+        "velocity": 252.4,
+        "altitude": 11003.28
+    },
+    {
+        "icao24": "a09890",
+        "callsign": "N1377S",
+        "country": "United States",
+        "velocity": 63.29,
+        "altitude": 1539.24
+    },
+    {
+        "icao24": "c05aa2",
+        "callsign": "CGIIJ",
+        "country": "Canada",
+        "velocity": 54.7,
+        "altitude": 533.4
+    },
+    {
+        "icao24": "a716f6",
+        "callsign": "DAL421",
+        "country": "United States",
+        "velocity": 89.27,
+        "altitude": 510.54
+    },
+    {
+        "icao24": "c06dba",
+        "callsign": "PVL7710",
+        "country": "Canada",
+        "velocity": 180.79,
+        "altitude": 7840.98
+    },
+    {
+        "icao24": "a6f818",
+        "callsign": "N54803",
+        "country": "United States",
+        "velocity": 55.51,
+        "altitude": 1691.64
+    },
+    {
+        "icao24": "a32218",
+        "callsign": "N3003E",
+        "country": "United States",
+        "velocity": 39.45,
+        "altitude": 320.04
+    },
+    {
+        "icao24": "aa9801",
+        "callsign": "AAL193",
+        "country": "United States",
+        "velocity": 234.26,
+        "altitude": 11247.12
+    },
+    {
+        "icao24": "a86c7b",
+        "callsign": "N64180",
+        "country": "United States",
+        "velocity": 1.54,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "c012f2",
+        "callsign": "WEN3402",
+        "country": "Canada",
+        "velocity": 189.28,
+        "altitude": 7970.52
+    },
+    {
+        "icao24": "aad3b3",
+        "callsign": "N797TD",
+        "country": "United States",
+        "velocity": 257.92,
+        "altitude": 13472.16
+    },
+    {
+        "icao24": "a49bc7",
+        "callsign": "N3962X",
+        "country": "United States",
+        "velocity": 69.12,
+        "altitude": 388.62
+    },
+    {
+        "icao24": "ac26cf",
+        "callsign": "RPA5678",
+        "country": "United States",
+        "velocity": 90.73,
+        "altitude": 1242.06
+    },
+    {
+        "icao24": "3965a0",
+        "callsign": "AFR22J",
+        "country": "France",
+        "velocity": 247.54,
+        "altitude": 11315.7
+    },
+    {
+        "icao24": "c023c8",
+        "callsign": "ACA186",
+        "country": "Canada",
+        "velocity": 280.57,
+        "altitude": 12344.4
+    },
+    {
+        "icao24": "a0816e",
+        "callsign": "N1311L",
+        "country": "United States",
+        "velocity": 57.31,
+        "altitude": 609.6
+    },
+    {
+        "icao24": "ab4bf0",
+        "callsign": "N827MA",
+        "country": "United States",
+        "velocity": 42.29,
+        "altitude": 830.58
+    },
+    {
+        "icao24": "ad9ed6",
+        "callsign": "NDU77",
+        "country": "United States",
+        "velocity": 54.99,
+        "altitude": 1699.26
+    },
+    {
+        "icao24": "c023ae",
+        "callsign": "ACA107",
+        "country": "Canada",
+        "velocity": 233.31,
+        "altitude": 11460.48
+    },
+    {
+        "icao24": "a15f1d",
+        "callsign": "N188HK",
+        "country": "United States",
+        "velocity": 64.31,
+        "altitude": 1234.44
+    },
+    {
+        "icao24": "a72707",
+        "callsign": "N560BD",
+        "country": "United States",
+        "velocity": 54.64,
+        "altitude": 213.36
+    },
+    {
+        "icao24": "ad3251",
+        "callsign": "N95AC",
+        "country": "United States",
+        "velocity": 65.36,
+        "altitude": 1645.92
+    },
+    {
+        "icao24": "4077d3",
+        "callsign": "VIR103M",
+        "country": "United Kingdom",
+        "velocity": 246.94,
+        "altitude": 11932.92
+    },
+    {
+        "icao24": "a4b420",
+        "callsign": "ASA507",
+        "country": "United States",
+        "velocity": 258.57,
+        "altitude": 11170.92
+    },
+    {
+        "icao24": "4077d4",
+        "callsign": "VIR9J",
+        "country": "United Kingdom",
+        "velocity": 247.54,
+        "altitude": 11932.92
+    },
+    {
+        "icao24": "aae59e",
+        "callsign": "ASA444",
+        "country": "United States",
+        "velocity": 3.09,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a5d400",
+        "callsign": "N475DH",
+        "country": "United States",
+        "velocity": 170.82,
+        "altitude": 5791.2
+    },
+    {
+        "icao24": "a9eab5",
+        "callsign": "N738VY",
+        "country": "United States",
+        "velocity": 55.41,
+        "altitude": 563.88
+    },
+    {
+        "icao24": "c06ad6",
+        "callsign": "SYB094",
+        "country": "Canada",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a2cf5c",
+        "callsign": "N280QC",
+        "country": "United States",
+        "velocity": 211.76,
+        "altitude": 9448.8
+    },
+    {
+        "icao24": "a223f0",
+        "callsign": "EJA237",
+        "country": "United States",
+        "velocity": 8.23,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a9b70e",
+        "callsign": "TDY1776",
+        "country": "United States",
+        "velocity": 89.41,
+        "altitude": 3200.4
+    },
+    {
+        "icao24": "485f82",
+        "callsign": "KLM615",
+        "country": "Kingdom of the Netherlands",
+        "velocity": 228.28,
+        "altitude": 12504.42
+    },
+    {
+        "icao24": "aa93c9",
+        "callsign": "Unknown",
+        "country": "United States",
+        "velocity": 228.46,
+        "altitude": 11239.5
+    },
+    {
+        "icao24": "a4fc4a",
+        "callsign": "N420GW",
+        "country": "United States",
+        "velocity": 77.21,
+        "altitude": 1402.08
+    },
+    {
+        "icao24": "aa3f6b",
+        "callsign": "USC23",
+        "country": "United States",
+        "velocity": 249.6,
+        "altitude": 13220.7
+    },
+    {
+        "icao24": "a846d1",
+        "callsign": "SKW5265",
+        "country": "United States",
+        "velocity": 5.66,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a4a0d9",
+        "callsign": "DAL754",
+        "country": "United States",
+        "velocity": 265.44,
+        "altitude": 11285.22
+    },
+    {
+        "icao24": "aaf6ff",
+        "callsign": "BRW151",
+        "country": "United States",
+        "velocity": 45.93,
+        "altitude": 601.98
+    },
+    {
+        "icao24": "c2b2f1",
+        "callsign": "GRZL19",
+        "country": "Canada",
+        "velocity": 85.01,
+        "altitude": 1402.08
+    },
+    {
+        "icao24": "adef3d",
+        "callsign": "N99715",
+        "country": "United States",
+        "velocity": 40.26,
+        "altitude": 388.62
+    },
+    {
+        "icao24": "a0952a",
+        "callsign": "N13693",
+        "country": "United States",
+        "velocity": 47.63,
+        "altitude": 754.38
+    },
+    {
+        "icao24": "c0371f",
+        "callsign": "WJA1593",
+        "country": "Canada",
+        "velocity": 71.51,
+        "altitude": 1158.24
+    },
+    {
+        "icao24": "abaf9f",
+        "callsign": "JRE852",
+        "country": "United States",
+        "velocity": 160.2,
+        "altitude": 7726.68
+    },
+    {
+        "icao24": "a3ef7e",
+        "callsign": "UAL2375",
+        "country": "United States",
+        "velocity": 245.33,
+        "altitude": 11856.72
+    },
+    {
+        "icao24": "a739e1",
+        "callsign": "N565E",
+        "country": "United States",
+        "velocity": 104.86,
+        "altitude": 3573.78
+    },
+    {
+        "icao24": "a4c811",
+        "callsign": "EJA407",
+        "country": "United States",
+        "velocity": 196.41,
+        "altitude": 12824.46
+    },
+    {
+        "icao24": "a60814",
+        "callsign": "UAL2201",
+        "country": "United States",
+        "velocity": 95.31,
+        "altitude": 815.34
+    },
+    {
+        "icao24": "a35843",
+        "callsign": "UAL2654",
+        "country": "United States",
+        "velocity": 176.8,
+        "altitude": 7604.76
+    },
+    {
+        "icao24": "ac1190",
+        "callsign": "AAL1717",
+        "country": "United States",
+        "velocity": 202.62,
+        "altitude": 11612.88
+    },
+    {
+        "icao24": "a7ac54",
+        "callsign": "ASA210",
+        "country": "United States",
+        "velocity": 85.95,
+        "altitude": 1516.38
+    },
+    {
+        "icao24": "c035f8",
+        "callsign": "WJA1021",
+        "country": "Canada",
+        "velocity": 269.73,
+        "altitude": 12039.6
+    },
+    {
+        "icao24": "c022d0",
+        "callsign": "CFNET",
+        "country": "Canada",
+        "velocity": 44.8,
+        "altitude": 228.6
+    },
+    {
+        "icao24": "a570fb",
+        "callsign": "N45NM",
+        "country": "United States",
+        "velocity": 194.14,
+        "altitude": 12816.84
+    },
+    {
+        "icao24": "ab5f65",
+        "callsign": "N8317G",
+        "country": "United States",
+        "velocity": 54.94,
+        "altitude": 289.56
+    },
+    {
+        "icao24": "c05a0a",
+        "callsign": "AKT150",
+        "country": "Canada",
+        "velocity": 220.25,
+        "altitude": 8702.04
+    },
+    {
+        "icao24": "aad336",
+        "callsign": "NDU97T",
+        "country": "United States",
+        "velocity": 62.9,
+        "altitude": 2209.8
+    },
+    {
+        "icao24": "a57254",
+        "callsign": "N450CF",
+        "country": "United States",
+        "velocity": 96.17,
+        "altitude": 1813.56
+    },
+    {
+        "icao24": "c05a16",
+        "callsign": "CGICZ",
+        "country": "Canada",
+        "velocity": 56.68,
+        "altitude": 373.38
+    },
+    {
+        "icao24": "aac03d",
+        "callsign": "ENY3446",
+        "country": "United States",
+        "velocity": 69.64,
+        "altitude": 411.48
+    },
+    {
+        "icao24": "abf375",
+        "callsign": "SWA2960",
+        "country": "United States",
+        "velocity": 175.46,
+        "altitude": 4358.64
+    },
+    {
+        "icao24": "ab1935",
+        "callsign": "N814LC",
+        "country": "United States",
+        "velocity": 138.57,
+        "altitude": 6941.82
+    },
+    {
+        "icao24": "ab192a",
+        "callsign": "N814KS",
+        "country": "United States",
+        "velocity": 53.03,
+        "altitude": 556.26
+    },
+    {
+        "icao24": "a357a4",
+        "callsign": "N314WC",
+        "country": "United States",
+        "velocity": 239.34,
+        "altitude": 12169.14
+    },
+    {
+        "icao24": "a0e4b2",
+        "callsign": "FDX3604",
+        "country": "United States",
+        "velocity": 285.65,
+        "altitude": 11917.68
+    },
+    {
+        "icao24": "c02582",
+        "callsign": "TXH5749",
+        "country": "Canada",
+        "velocity": 0.0,
+        "altitude": 38.1
+    },
+    {
+        "icao24": "a8ded6",
+        "callsign": "DAL555",
+        "country": "United States",
+        "velocity": 227.13,
+        "altitude": 10652.76
+    },
+    {
+        "icao24": "a081de",
+        "callsign": "N1314T",
+        "country": "United States",
+        "velocity": 19.61,
+        "altitude": 228.6
+    },
+    {
+        "icao24": "c07eda",
+        "callsign": "WJA794",
+        "country": "Canada",
+        "velocity": 242.59,
+        "altitude": 11719.56
+    },
+    {
+        "icao24": "ae77c4",
+        "callsign": "Unknown",
+        "country": "United States",
+        "velocity": 7.99,
+        "altitude": 236.22
+    },
+    {
+        "icao24": "a38d8f",
+        "callsign": "AAL990",
+        "country": "United States",
+        "velocity": 210.92,
+        "altitude": 11650.98
+    },
+    {
+        "icao24": "a03fc1",
+        "callsign": "N115LA",
+        "country": "United States",
+        "velocity": 70.55,
+        "altitude": 350.52
+    },
+    {
+        "icao24": "a4a1f0",
+        "callsign": "EJA398",
+        "country": "United States",
+        "velocity": 138.62,
+        "altitude": 2217.42
+    },
+    {
+        "icao24": "ac11c6",
+        "callsign": "EJA877",
+        "country": "United States",
+        "velocity": 54.58,
+        "altitude": 198.12
+    },
+    {
+        "icao24": "407995",
+        "callsign": "BAW173A",
+        "country": "United Kingdom",
+        "velocity": 245.64,
+        "altitude": 11300.46
+    },
+    {
+        "icao24": "a63d42",
+        "callsign": "AAL2675",
+        "country": "United States",
+        "velocity": 107.0,
+        "altitude": 1623.06
+    },
+    {
+        "icao24": "c06c8f",
+        "callsign": "CGPCW",
+        "country": "Canada",
+        "velocity": 155.91,
+        "altitude": 5341.62
+    },
+    {
+        "icao24": "c06c8a",
+        "callsign": "CGPCR",
+        "country": "Canada",
+        "velocity": 134.98,
+        "altitude": 6141.72
+    },
+    {
+        "icao24": "a1afd7",
+        "callsign": "N208BC",
+        "country": "United States",
+        "velocity": 116.8,
+        "altitude": 990.6
+    },
+    {
+        "icao24": "a9a4e2",
+        "callsign": "JIA5589",
+        "country": "United States",
+        "velocity": 141.25,
+        "altitude": 1844.04
+    },
+    {
+        "icao24": "c2b3c3",
+        "callsign": "HUSKY04",
+        "country": "Canada",
+        "velocity": 192.3,
+        "altitude": 7208.52
+    },
+    {
+        "icao24": "a58642",
+        "callsign": "N455SC",
+        "country": "United States",
+        "velocity": 244.34,
+        "altitude": 12260.58
+    },
+    {
+        "icao24": "a691f0",
+        "callsign": "N522SD",
+        "country": "United States",
+        "velocity": 25.54,
+        "altitude": 472.44
+    },
+    {
+        "icao24": "aa1a6a",
+        "callsign": "N750DX",
+        "country": "United States",
+        "velocity": 158.09,
+        "altitude": 3086.1
+    },
+    {
+        "icao24": "ae529a",
+        "callsign": "Unknown",
+        "country": "United States",
+        "velocity": 67.58,
+        "altitude": 2179.32
+    },
+    {
+        "icao24": "c06c82",
+        "callsign": "CGPCJ",
+        "country": "Canada",
+        "velocity": 98.32,
+        "altitude": 2674.62
+    },
+    {
+        "icao24": "a4794e",
+        "callsign": "DAL2570",
+        "country": "United States",
+        "velocity": 202.33,
+        "altitude": 5265.42
+    },
+    {
+        "icao24": "040190",
+        "callsign": "ETH553",
+        "country": "Ethiopia",
+        "velocity": 262.4,
+        "altitude": 10957.56
+    },
+    {
+        "icao24": "c0669e",
+        "callsign": "WJA668",
+        "country": "Canada",
+        "velocity": 244.7,
+        "altitude": 11711.94
+    },
+    {
+        "icao24": "c04034",
+        "callsign": "CFYID",
+        "country": "Canada",
+        "velocity": 137.72,
+        "altitude": 8930.64
+    },
+    {
+        "icao24": "4ca4b0",
+        "callsign": "ITY650",
+        "country": "Ireland",
+        "velocity": 227.01,
+        "altitude": 12504.42
+    },
+    {
+        "icao24": "aa5b92",
+        "callsign": "AAL201",
+        "country": "United States",
+        "velocity": 253.53,
+        "altitude": 12100.56
+    },
+    {
+        "icao24": "c1e985",
+        "callsign": "APT2",
+        "country": "Canada",
+        "velocity": 12.86,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a38641",
+        "callsign": "SKW4070",
+        "country": "United States",
+        "velocity": 215.25,
+        "altitude": 11148.06
+    },
+    {
+        "icao24": "a4f4eb",
+        "callsign": "N4185M",
+        "country": "United States",
+        "velocity": 71.99,
+        "altitude": 1348.74
+    },
+    {
+        "icao24": "c07982",
+        "callsign": "CJT301",
+        "country": "Canada",
+        "velocity": 219.73,
+        "altitude": 9982.2
+    },
+    {
+        "icao24": "a2c93f",
+        "callsign": "EDV4687",
+        "country": "United States",
+        "velocity": 72.3,
+        "altitude": 205.74
+    },
+    {
+        "icao24": "a0bcb7",
+        "callsign": "CNS44",
+        "country": "United States",
+        "velocity": 159.62,
+        "altitude": 6621.78
+    },
+    {
+        "icao24": "780204",
+        "callsign": "CPA830",
+        "country": "China",
+        "velocity": 277.94,
+        "altitude": 11681.46
+    },
+    {
+        "icao24": "c0799a",
+        "callsign": "TSC729",
+        "country": "Canada",
+        "velocity": 227.57,
+        "altitude": 12481.56
+    },
+    {
+        "icao24": "a6496b",
+        "callsign": "GJS4185",
+        "country": "United States",
+        "velocity": 142.52,
+        "altitude": 2186.94
+    },
+    {
+        "icao24": "a6dfaa",
+        "callsign": "DAL2092",
+        "country": "United States",
+        "velocity": 217.3,
+        "altitude": 10172.7
+    },
+    {
+        "icao24": "a7da9f",
+        "callsign": "TFF927",
+        "country": "United States",
+        "velocity": 194.73,
+        "altitude": 10218.42
+    },
+    {
+        "icao24": "a7563a",
+        "callsign": "DAL120",
+        "country": "United States",
+        "velocity": 291.8,
+        "altitude": 12473.94
+    },
+    {
+        "icao24": "c07966",
+        "callsign": "Unknown",
+        "country": "Canada",
+        "velocity": 1.54,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a13376",
+        "callsign": "N177CX",
+        "country": "United States",
+        "velocity": 35.96,
+        "altitude": 563.88
+    },
+    {
+        "icao24": "ab7b67",
+        "callsign": "N839SP",
+        "country": "United States",
+        "velocity": 38.24,
+        "altitude": 1082.04
+    },
+    {
+        "icao24": "acb5d2",
+        "callsign": "EJA918",
+        "country": "United States",
+        "velocity": 85.88,
+        "altitude": 807.72
+    },
+    {
+        "icao24": "add5b0",
+        "callsign": "N9905F",
+        "country": "United States",
+        "velocity": 30.77,
+        "altitude": 106.68
+    },
+    {
+        "icao24": "c051e2",
+        "callsign": "ACA301",
+        "country": "Canada",
+        "velocity": 31.9,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a3e8b7",
+        "callsign": "CAP3851",
+        "country": "United States",
+        "velocity": 46.92,
+        "altitude": 723.9
+    },
+    {
+        "icao24": "acb679",
+        "callsign": "EDV5571",
+        "country": "United States",
+        "velocity": 161.54,
+        "altitude": 3985.26
+    },
+    {
+        "icao24": "c064d8",
+        "callsign": "ACA317",
+        "country": "Canada",
+        "velocity": 213.41,
+        "altitude": 11041.38
+    },
+    {
+        "icao24": "394a07",
+        "callsign": "AFR98G",
+        "country": "France",
+        "velocity": 239.31,
+        "altitude": 10721.34
+    },
+    {
+        "icao24": "a05b78",
+        "callsign": "DAL2125",
+        "country": "United States",
+        "velocity": 0.06,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "394a05",
+        "callsign": "AFR020",
+        "country": "France",
+        "velocity": 234.28,
+        "altitude": 11643.36
+    },
+    {
+        "icao24": "394a15",
+        "callsign": "AFR84E",
+        "country": "France",
+        "velocity": 240.44,
+        "altitude": 11445.24
+    },
+    {
+        "icao24": "c064c3",
+        "callsign": "CGMEC",
+        "country": "Canada",
+        "velocity": 72.81,
+        "altitude": 1950.72
+    },
+    {
+        "icao24": "aca385",
+        "callsign": "N913TM",
+        "country": "United States",
+        "velocity": 131.01,
+        "altitude": 9654.54
+    },
+    {
+        "icao24": "a1a8db",
+        "callsign": "N206FS",
+        "country": "United States",
+        "velocity": 65.68,
+        "altitude": 502.92
+    },
+    {
+        "icao24": "a385b2",
+        "callsign": "N326ME",
+        "country": "United States",
+        "velocity": 35.22,
+        "altitude": 22.86
+    },
+    {
+        "icao24": "a9961f",
+        "callsign": "XSR717",
+        "country": "United States",
+        "velocity": 244.2,
+        "altitude": 9761.22
+    },
+    {
+        "icao24": "aba92f",
+        "callsign": "Unknown",
+        "country": "United States",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a7ee38",
+        "callsign": "N61US",
+        "country": "United States",
+        "velocity": 67.26,
+        "altitude": 1828.8
+    },
+    {
+        "icao24": "a8a075",
+        "callsign": "N655MW",
+        "country": "United States",
+        "velocity": 76.62,
+        "altitude": 601.98
+    },
+    {
+        "icao24": "a622bc",
+        "callsign": "ASA1628",
+        "country": "United States",
+        "velocity": 211.0,
+        "altitude": 11148.06
+    },
+    {
+        "icao24": "aa6e0f",
+        "callsign": "N771PM",
+        "country": "United States",
+        "velocity": 240.68,
+        "altitude": 13152.12
+    },
+    {
+        "icao24": "ad1ca5",
+        "callsign": "TWY94",
+        "country": "United States",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a4f5a0",
+        "callsign": "ASA53",
+        "country": "United States",
+        "velocity": 239.68,
+        "altitude": 11353.8
+    },
+    {
+        "icao24": "a55e46",
+        "callsign": "GTI654",
+        "country": "United States",
+        "velocity": 244.18,
+        "altitude": 9982.2
+    },
+    {
+        "icao24": "a2a2e3",
+        "callsign": "UAL109",
+        "country": "United States",
+        "velocity": 244.59,
+        "altitude": 12512.04
+    },
+    {
+        "icao24": "a43e83",
+        "callsign": "UAL669",
+        "country": "United States",
+        "velocity": 257.12,
+        "altitude": 11079.48
+    },
+    {
+        "icao24": "acec87",
+        "callsign": "N93157",
+        "country": "United States",
+        "velocity": 86.21,
+        "altitude": 3040.38
+    },
+    {
+        "icao24": "a7db7b",
+        "callsign": "N605T",
+        "country": "United States",
+        "velocity": 61.5,
+        "altitude": 1074.42
+    },
+    {
+        "icao24": "a91b44",
+        "callsign": "UAL965",
+        "country": "United States",
+        "velocity": 184.94,
+        "altitude": 8100.06
+    },
+    {
+        "icao24": "a18dac",
+        "callsign": "N2DR",
+        "country": "United States",
+        "velocity": 91.87,
+        "altitude": 2468.88
+    },
+    {
+        "icao24": "a7ee67",
+        "callsign": "N61WP",
+        "country": "United States",
+        "velocity": 47.85,
+        "altitude": 358.14
+    },
+    {
+        "icao24": "c0673a",
+        "callsign": "GLR8110",
+        "country": "Canada",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a36130",
+        "callsign": "DAL803",
+        "country": "United States",
+        "velocity": 227.74,
+        "altitude": 7719.06
+    },
+    {
+        "icao24": "a12185",
+        "callsign": "N172KJ",
+        "country": "United States",
+        "velocity": 43.09,
+        "altitude": 434.34
+    },
+    {
+        "icao24": "ab46ec",
+        "callsign": "N8258P",
+        "country": "United States",
+        "velocity": 78.5,
+        "altitude": 1988.82
+    },
+    {
+        "icao24": "a75710",
+        "callsign": "JIA5020",
+        "country": "United States",
+        "velocity": 253.48,
+        "altitude": 9898.38
+    },
+    {
+        "icao24": "71c044",
+        "callsign": "KAL8283",
+        "country": "Republic of Korea",
+        "velocity": 225.25,
+        "altitude": 7284.72
+    },
+    {
+        "icao24": "a529b5",
+        "callsign": "N43136",
+        "country": "United States",
+        "velocity": 37.21,
+        "altitude": 891.54
+    },
+    {
+        "icao24": "a9c11e",
+        "callsign": "N72788",
+        "country": "United States",
+        "velocity": 52.35,
+        "altitude": 502.92
+    },
+    {
+        "icao24": "a399b9",
+        "callsign": "EDV4705",
+        "country": "United States",
+        "velocity": 75.02,
+        "altitude": 464.82
+    },
+    {
+        "icao24": "a5f198",
+        "callsign": "N482SA",
+        "country": "United States",
+        "velocity": 34.53,
+        "altitude": 1432.56
+    },
+    {
+        "icao24": "ab59c9",
+        "callsign": "EJA830",
+        "country": "United States",
+        "velocity": 218.58,
+        "altitude": 5379.72
+    },
+    {
+        "icao24": "a8b421",
+        "callsign": "N66ZB",
+        "country": "United States",
+        "velocity": 162.57,
+        "altitude": 5334.0
+    },
+    {
+        "icao24": "a5047c",
+        "callsign": "EJA422",
+        "country": "United States",
+        "velocity": 211.57,
+        "altitude": 7056.12
+    },
+    {
+        "icao24": "a120b9",
+        "callsign": "N172BE",
+        "country": "United States",
+        "velocity": 41.12,
+        "altitude": 182.88
+    },
+    {
+        "icao24": "a3b171",
+        "callsign": "N337SS",
+        "country": "United States",
+        "velocity": 44.52,
+        "altitude": 365.76
+    },
+    {
+        "icao24": "a9d40b",
+        "callsign": "N732SB",
+        "country": "United States",
+        "velocity": 152.73,
+        "altitude": 8092.44
+    },
+    {
+        "icao24": "a1cc49",
+        "callsign": "N215CB",
+        "country": "United States",
+        "velocity": 94.68,
+        "altitude": 1341.12
+    },
+    {
+        "icao24": "a146f9",
+        "callsign": "UAL229",
+        "country": "United States",
+        "velocity": 229.34,
+        "altitude": 11216.64
+    },
+    {
+        "icao24": "ab59f4",
+        "callsign": "SKW3879",
+        "country": "United States",
+        "velocity": 187.34,
+        "altitude": 5052.06
+    },
+    {
+        "icao24": "c052e0",
+        "callsign": "JZA398",
+        "country": "Canada",
+        "velocity": 253.26,
+        "altitude": 11437.62
+    },
+    {
+        "icao24": "c065ee",
+        "callsign": "SST913",
+        "country": "Canada",
+        "velocity": 131.71,
+        "altitude": 7551.42
+    },
+    {
+        "icao24": "c1e8d6",
+        "callsign": "TR454",
+        "country": "Canada",
+        "velocity": 7.72,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a133d5",
+        "callsign": "N177GS",
+        "country": "United States",
+        "velocity": 56.11,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a996a1",
+        "callsign": "IRO717",
+        "country": "United States",
+        "velocity": 96.1,
+        "altitude": 4076.7
+    },
+    {
+        "icao24": "a3c3e2",
+        "callsign": "N34133",
+        "country": "United States",
+        "velocity": 55.47,
+        "altitude": 2103.12
+    },
+    {
+        "icao24": "040102",
+        "callsign": "ETH575",
+        "country": "Ethiopia",
+        "velocity": 265.34,
+        "altitude": 11650.98
+    },
+    {
+        "icao24": "ac6745",
+        "callsign": "CFS8744",
+        "country": "United States",
+        "velocity": 82.6,
+        "altitude": 2377.44
+    },
+    {
+        "icao24": "4850e6",
+        "callsign": "KLM627",
+        "country": "Kingdom of the Netherlands",
+        "velocity": 250.47,
+        "altitude": 11963.4
+    },
+    {
+        "icao24": "a120fe",
+        "callsign": "DAL233",
+        "country": "United States",
+        "velocity": 225.22,
+        "altitude": 11925.3
+    },
+    {
+        "icao24": "a31f94",
+        "callsign": "N300CR",
+        "country": "United States",
+        "velocity": 106.1,
+        "altitude": 1973.58
+    },
+    {
+        "icao24": "a66c5d",
+        "callsign": "N5128R",
+        "country": "United States",
+        "velocity": 53.61,
+        "altitude": 1661.16
+    },
+    {
+        "icao24": "a636aa",
+        "callsign": "N5QP",
+        "country": "United States",
+        "velocity": 38.31,
+        "altitude": 335.28
+    },
+    {
+        "icao24": "ac5462",
+        "callsign": "N894C",
+        "country": "United States",
+        "velocity": 192.81,
+        "altitude": 12382.5
+    },
+    {
+        "icao24": "c078ac",
+        "callsign": "TSC481",
+        "country": "Canada",
+        "velocity": 230.83,
+        "altitude": 12519.66
+    },
+    {
+        "icao24": "a97172",
+        "callsign": "N70739",
+        "country": "United States",
+        "velocity": 36.13,
+        "altitude": 342.9
+    },
+    {
+        "icao24": "a55f6c",
+        "callsign": "RPA4488",
+        "country": "United States",
+        "velocity": 206.12,
+        "altitude": 8481.06
+    },
+    {
+        "icao24": "a03745",
+        "callsign": "GMN56",
+        "country": "United States",
+        "velocity": 90.84,
+        "altitude": 3291.84
+    },
+    {
+        "icao24": "a07dc8",
+        "callsign": "UAL125",
+        "country": "United States",
+        "velocity": 239.53,
+        "altitude": 11932.92
+    },
+    {
+        "icao24": "a07dc9",
+        "callsign": "UAL971",
+        "country": "United States",
+        "velocity": 242.04,
+        "altitude": 11574.78
+    },
+    {
+        "icao24": "a06aba",
+        "callsign": "RPA4760",
+        "country": "United States",
+        "velocity": 181.94,
+        "altitude": 5951.22
+    },
+    {
+        "icao24": "a7fe18",
+        "callsign": "N614FA",
+        "country": "United States",
+        "velocity": 55.56,
+        "altitude": 1668.78
+    },
+    {
+        "icao24": "a79b10",
+        "callsign": "N59AB",
+        "country": "United States",
+        "velocity": 135.7,
+        "altitude": 9852.66
+    },
+    {
+        "icao24": "a8d5a0",
+        "callsign": "UAL3035",
+        "country": "United States",
+        "velocity": 10.8,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a8e8a0",
+        "callsign": "UAL135",
+        "country": "United States",
+        "velocity": 238.7,
+        "altitude": 11224.26
+    },
+    {
+        "icao24": "c0770a",
+        "callsign": "CGTCB",
+        "country": "Canada",
+        "velocity": 114.52,
+        "altitude": 7147.56
+    },
+    {
+        "icao24": "adc171",
+        "callsign": "N986AC",
+        "country": "United States",
+        "velocity": 84.05,
+        "altitude": 731.52
+    },
+    {
+        "icao24": "a1dab3",
+        "callsign": "JBU842",
+        "country": "United States",
+        "velocity": 233.7,
+        "altitude": 10713.72
+    },
+    {
+        "icao24": "a1311e",
+        "callsign": "SKW3132",
+        "country": "United States",
+        "velocity": 138.04,
+        "altitude": 3406.14
+    },
+    {
+        "icao24": "a4077d",
+        "callsign": "DAL2982",
+        "country": "United States",
+        "velocity": 0.77,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "ac76f2",
+        "callsign": "DAL536",
+        "country": "United States",
+        "velocity": 251.24,
+        "altitude": 10965.18
+    },
+    {
+        "icao24": "a4076c",
+        "callsign": "NDU59",
+        "country": "United States",
+        "velocity": 34.09,
+        "altitude": 1722.12
+    },
+    {
+        "icao24": "c1e5ad",
+        "callsign": "WLD64",
+        "country": "Canada",
+        "velocity": 11.32,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a7b779",
+        "callsign": "ASA651",
+        "country": "United States",
+        "velocity": 233.06,
+        "altitude": 11437.62
+    },
+    {
+        "icao24": "c062d1",
+        "callsign": "PAG629",
+        "country": "Canada",
+        "velocity": 116.14,
+        "altitude": 1264.92
+    },
+    {
+        "icao24": "ab4489",
+        "callsign": "DAL263",
+        "country": "United States",
+        "velocity": 228.5,
+        "altitude": 11330.94
+    },
+    {
+        "icao24": "a169e6",
+        "callsign": "N190TT",
+        "country": "United States",
+        "velocity": 127.82,
+        "altitude": 7299.96
+    },
+    {
+        "icao24": "a3c198",
+        "callsign": "LXJ341",
+        "country": "United States",
+        "velocity": 120.41,
+        "altitude": 2598.42
+    },
+    {
+        "icao24": "acb469",
+        "callsign": "N918AF",
+        "country": "United States",
+        "velocity": 148.78,
+        "altitude": 6393.18
+    },
+    {
+        "icao24": "c062e8",
+        "callsign": "CGLLV",
+        "country": "Canada",
+        "velocity": 53.52,
+        "altitude": 1493.52
+    },
+    {
+        "icao24": "a9f737",
+        "callsign": "N741KW",
+        "country": "United States",
+        "velocity": 2.57,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "ae4dde",
+        "callsign": "TROY704",
+        "country": "United States",
+        "velocity": 56.41,
+        "altitude": 6073.14
+    },
+    {
+        "icao24": "a74105",
+        "callsign": "N567BA",
+        "country": "United States",
+        "velocity": 41.93,
+        "altitude": 487.68
+    },
+    {
+        "icao24": "acb45d",
+        "callsign": "N91795",
+        "country": "United States",
+        "velocity": 51.97,
+        "altitude": 1821.18
+    },
+    {
+        "icao24": "acb470",
+        "callsign": "AAL327",
+        "country": "United States",
+        "velocity": 246.02,
+        "altitude": 11689.08
+    },
+    {
+        "icao24": "a8d701",
+        "callsign": "N669PV",
+        "country": "United States",
+        "velocity": 153.22,
+        "altitude": 2042.16
+    },
+    {
+        "icao24": "c088fb",
+        "callsign": "WJA1583",
+        "country": "Canada",
+        "velocity": 215.6,
+        "altitude": 10789.92
+    },
+    {
+        "icao24": "a909b8",
+        "callsign": "KAP27",
+        "country": "United States",
+        "velocity": 55.45,
+        "altitude": 784.86
+    },
+    {
+        "icao24": "c05086",
+        "callsign": "ACA191",
+        "country": "Canada",
+        "velocity": 230.58,
+        "altitude": 10843.26
+    },
+    {
+        "icao24": "a32f71",
+        "callsign": "AAL1277",
+        "country": "United States",
+        "velocity": 213.46,
+        "altitude": 10142.22
+    },
+    {
+        "icao24": "ad9712",
+        "callsign": "JBU397",
+        "country": "United States",
+        "velocity": 137.83,
+        "altitude": 3421.38
+    },
+    {
+        "icao24": "c00e25",
+        "callsign": "ACA690",
+        "country": "Canada",
+        "velocity": 251.41,
+        "altitude": 9639.3
+    },
+    {
+        "icao24": "a81f1f",
+        "callsign": "QXE2002",
+        "country": "United States",
+        "velocity": 6.94,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a31c2c",
+        "callsign": "N3RW",
+        "country": "United States",
+        "velocity": 36.1,
+        "altitude": 243.84
+    },
+    {
+        "icao24": "a6cc04",
+        "callsign": "N537SF",
+        "country": "United States",
+        "velocity": 13.38,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "ac0dba",
+        "callsign": "N876MG",
+        "country": "United States",
+        "velocity": 49.27,
+        "altitude": 1066.8
+    },
+    {
+        "icao24": "a526a6",
+        "callsign": "N4308Z",
+        "country": "United States",
+        "velocity": 82.65,
+        "altitude": 1501.14
+    },
+    {
+        "icao24": "c0503d",
+        "callsign": "CGEKA",
+        "country": "Canada",
+        "velocity": 0.64,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "c0636c",
+        "callsign": "PTR2314",
+        "country": "Canada",
+        "velocity": 169.93,
+        "altitude": 7536.18
+    },
+    {
+        "icao24": "c1e659",
+        "callsign": "OPS20",
+        "country": "Canada",
+        "velocity": 11.32,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "c1e65b",
+        "callsign": "OPS25",
+        "country": "Canada",
+        "velocity": 5.14,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "c06589",
+        "callsign": "ACA100",
+        "country": "Canada",
+        "velocity": 189.38,
+        "altitude": 5722.62
+    },
+    {
+        "icao24": "a67c94",
+        "callsign": "N517MS",
+        "country": "United States",
+        "velocity": 58.03,
+        "altitude": 1203.96
+    },
+    {
+        "icao24": "c1e880",
+        "callsign": "TR440",
+        "country": "Canada",
+        "velocity": 6.69,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a07ed6",
+        "callsign": "N1309T",
+        "country": "United States",
+        "velocity": 45.34,
+        "altitude": 327.66
+    },
+    {
+        "icao24": "c1e84d",
+        "callsign": "Unknown",
+        "country": "Canada",
+        "velocity": 10.8,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a07eb3",
+        "callsign": "N1308T",
+        "country": "United States",
+        "velocity": 22.69,
+        "altitude": 266.7
+    },
+    {
+        "icao24": "a27816",
+        "callsign": "N25836",
+        "country": "United States",
+        "velocity": 37.04,
+        "altitude": 312.42
+    },
+    {
+        "icao24": "c1e84a",
+        "callsign": "OPS1",
+        "country": "Canada",
+        "velocity": 13.89,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a8e9fd",
+        "callsign": "UAL1784",
+        "country": "United States",
+        "velocity": 216.93,
+        "altitude": 7627.62
+    },
+    {
+        "icao24": "c1e869",
+        "callsign": "MTC680",
+        "country": "Canada",
+        "velocity": 18.52,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "c05214",
+        "callsign": "Unknown",
+        "country": "Canada",
+        "velocity": 126.28,
+        "altitude": 5524.5
+    },
+    {
+        "icao24": "aba913",
+        "callsign": "N850TT",
+        "country": "United States",
+        "velocity": 122.81,
+        "altitude": 5295.9
+    },
+    {
+        "icao24": "aca1da",
+        "callsign": "ASA479",
+        "country": "United States",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "c1e850",
+        "callsign": "Unknown",
+        "country": "Canada",
+        "velocity": 4.63,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "c1e845",
+        "callsign": "BMN72",
+        "country": "Canada",
+        "velocity": 11.83,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "c1e847",
+        "callsign": "Unknown",
+        "country": "Canada",
+        "velocity": 12.86,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "aa394e",
+        "callsign": "N758RX",
+        "country": "United States",
+        "velocity": 53.88,
+        "altitude": 579.12
+    },
+    {
+        "icao24": "ac64a6",
+        "callsign": "SKW4059",
+        "country": "United States",
+        "velocity": 213.91,
+        "altitude": 4869.18
+    },
+    {
+        "icao24": "a52898",
+        "callsign": "UAL609",
+        "country": "United States",
+        "velocity": 7.2,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "48d981",
+        "callsign": "PLF130",
+        "country": "Poland",
+        "velocity": 233.09,
+        "altitude": 11338.56
+    },
+    {
+        "icao24": "a8881e",
+        "callsign": "QXE2179",
+        "country": "United States",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a52844",
+        "callsign": "EJA431",
+        "country": "United States",
+        "velocity": 2.06,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "acb4c1",
+        "callsign": "DAL2697",
+        "country": "United States",
+        "velocity": 203.36,
+        "altitude": 7193.28
+    },
+    {
+        "icao24": "a2659a",
+        "callsign": "UAL43",
+        "country": "United States",
+        "velocity": 248.78,
+        "altitude": 10637.52
+    },
+    {
+        "icao24": "a993f1",
+        "callsign": "SKW4989",
+        "country": "United States",
+        "velocity": 178.99,
+        "altitude": 9669.78
+    },
+    {
+        "icao24": "aa3909",
+        "callsign": "N758PC",
+        "country": "United States",
+        "velocity": 97.45,
+        "altitude": 3002.28
+    },
+    {
+        "icao24": "c050c5",
+        "callsign": "ACA322",
+        "country": "Canada",
+        "velocity": 254.36,
+        "altitude": 11125.2
+    },
+    {
+        "icao24": "a4927e",
+        "callsign": "JRE394",
+        "country": "United States",
+        "velocity": 213.61,
+        "altitude": 13723.62
+    },
+    {
+        "icao24": "a05a03",
+        "callsign": "UAL979",
+        "country": "United States",
+        "velocity": 224.28,
+        "altitude": 11498.58
+    },
+    {
+        "icao24": "a67bd3",
+        "callsign": "DAL188",
+        "country": "United States",
+        "velocity": 278.13,
+        "altitude": 12123.42
+    },
+    {
+        "icao24": "acfbfd",
+        "callsign": "ASA277",
+        "country": "United States",
+        "velocity": 234.36,
+        "altitude": 11551.92
+    },
+    {
+        "icao24": "c063c8",
+        "callsign": "CWA927",
+        "country": "Canada",
+        "velocity": 83.06,
+        "altitude": 4838.7
+    },
+    {
+        "icao24": "aba847",
+        "callsign": "N850KP",
+        "country": "United States",
+        "velocity": 54.62,
+        "altitude": 556.26
+    },
+    {
+        "icao24": "a55d63",
+        "callsign": "CAP2150",
+        "country": "United States",
+        "velocity": 39.13,
+        "altitude": 495.3
+    },
+    {
+        "icao24": "a29a2e",
+        "callsign": "N267ND",
+        "country": "United States",
+        "velocity": 41.16,
+        "altitude": 137.16
+    },
+    {
+        "icao24": "a754b5",
+        "callsign": "UAL289",
+        "country": "United States",
+        "velocity": 230.06,
+        "altitude": 11216.64
+    },
+    {
+        "icao24": "a07fb5",
+        "callsign": "VJA131",
+        "country": "United States",
+        "velocity": 218.17,
+        "altitude": 9410.7
+    },
+    {
+        "icao24": "a7ebfa",
+        "callsign": "N60969",
+        "country": "United States",
+        "velocity": 67.5,
+        "altitude": 1516.38
+    },
+    {
+        "icao24": "a3d4c6",
+        "callsign": "DAL2983",
+        "country": "United States",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a42a37",
+        "callsign": "EDV4951",
+        "country": "United States",
+        "velocity": 182.53,
+        "altitude": 6522.72
+    },
+    {
+        "icao24": "ab2512",
+        "callsign": "N817TM",
+        "country": "United States",
+        "velocity": 75.62,
+        "altitude": 1539.24
+    },
+    {
+        "icao24": "a25740",
+        "callsign": "N25XP",
+        "country": "United States",
+        "velocity": 206.92,
+        "altitude": 12900.66
+    },
+    {
+        "icao24": "a11106",
+        "callsign": "N168SR",
+        "country": "United States",
+        "velocity": 54.59,
+        "altitude": 914.4
+    },
+    {
+        "icao24": "a0ade2",
+        "callsign": "AAL1415",
+        "country": "United States",
+        "velocity": 232.6,
+        "altitude": 10782.3
+    },
+    {
+        "icao24": "aaaec0",
+        "callsign": "CFS8675",
+        "country": "United States",
+        "velocity": 54.82,
+        "altitude": 2118.36
+    },
+    {
+        "icao24": "ab1203",
+        "callsign": "AAL1633",
+        "country": "United States",
+        "velocity": 280.53,
+        "altitude": 9951.72
+    },
+    {
+        "icao24": "ac583f",
+        "callsign": "DAL868",
+        "country": "United States",
+        "velocity": 216.31,
+        "altitude": 10835.64
+    },
+    {
+        "icao24": "a9e8ef",
+        "callsign": "N738BU",
+        "country": "United States",
+        "velocity": 57.62,
+        "altitude": 594.36
+    },
+    {
+        "icao24": "c0314c",
+        "callsign": "SUT3965",
+        "country": "Canada",
+        "velocity": 164.02,
+        "altitude": 4107.18
+    },
+    {
+        "icao24": "a36468",
+        "callsign": "N3179C",
+        "country": "United States",
+        "velocity": 64.51,
+        "altitude": 1394.46
+    },
+    {
+        "icao24": "a9e8ce",
+        "callsign": "ASA1541",
+        "country": "United States",
+        "velocity": 236.69,
+        "altitude": 10302.24
+    },
+    {
+        "icao24": "a90aa2",
+        "callsign": "N68198",
+        "country": "United States",
+        "velocity": 44.16,
+        "altitude": 10759.44
+    },
+    {
+        "icao24": "407e21",
+        "callsign": "VIR5C",
+        "country": "United Kingdom",
+        "velocity": 242.58,
+        "altitude": 11635.74
+    },
+    {
+        "icao24": "a98766",
+        "callsign": "N713CB",
+        "country": "United States",
+        "velocity": 99.82,
+        "altitude": 2049.78
+    },
+    {
+        "icao24": "c03109",
+        "callsign": "SUT5945",
+        "country": "Canada",
+        "velocity": 149.45,
+        "altitude": 7360.92
+    },
+    {
+        "icao24": "aca6f6",
+        "callsign": "EJA914",
+        "country": "United States",
+        "velocity": 210.2,
+        "altitude": 9121.14
+    },
+    {
+        "icao24": "a42dfb",
+        "callsign": "CAP2164",
+        "country": "United States",
+        "velocity": 58.7,
+        "altitude": 1173.48
+    },
+    {
+        "icao24": "a85444",
+        "callsign": "N636CM",
+        "country": "United States",
+        "velocity": 36.01,
+        "altitude": 662.94
+    },
+    {
+        "icao24": "c05732",
+        "callsign": "CGHAN",
+        "country": "Canada",
+        "velocity": 3.34,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "c05736",
+        "callsign": "CGHAR",
+        "country": "Canada",
+        "velocity": 69.95,
+        "altitude": 312.42
+    },
+    {
+        "icao24": "c05724",
+        "callsign": "CGGZZ",
+        "country": "Canada",
+        "velocity": 4.89,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a53ad7",
+        "callsign": "EJA436",
+        "country": "United States",
+        "velocity": 60.37,
+        "altitude": 762.0
+    },
+    {
+        "icao24": "a4e786",
+        "callsign": "N415JL",
+        "country": "United States",
+        "velocity": 85.57,
+        "altitude": 2011.68
+    },
+    {
+        "icao24": "a3a152",
+        "callsign": "DAL1710",
+        "country": "United States",
+        "velocity": 10.8,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a519ea",
+        "callsign": "LXJ428",
+        "country": "United States",
+        "velocity": 8.75,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "ab49d4",
+        "callsign": "N8262S",
+        "country": "United States",
+        "velocity": 47.34,
+        "altitude": 533.4
+    },
+    {
+        "icao24": "a53c39",
+        "callsign": "N4363R",
+        "country": "United States",
+        "velocity": 36.56,
+        "altitude": 769.62
+    },
+    {
+        "icao24": "a4719a",
+        "callsign": "CNS1833",
+        "country": "United States",
+        "velocity": 128.48,
+        "altitude": 2827.02
+    },
+    {
+        "icao24": "a506df",
+        "callsign": "N423BB",
+        "country": "United States",
+        "velocity": 146.35,
+        "altitude": 4815.84
+    },
+    {
+        "icao24": "a230d6",
+        "callsign": "RPA5598",
+        "country": "United States",
+        "velocity": 180.92,
+        "altitude": 5212.08
+    },
+    {
+        "icao24": "ac56d9",
+        "callsign": "SWA1377",
+        "country": "United States",
+        "velocity": 172.93,
+        "altitude": 4610.1
+    },
+    {
+        "icao24": "add9c1",
+        "callsign": "N99171",
+        "country": "United States",
+        "velocity": 35.44,
+        "altitude": 1005.84
+    },
+    {
+        "icao24": "a483a2",
+        "callsign": "JRE390",
+        "country": "United States",
+        "velocity": 247.61,
+        "altitude": 14455.14
+    },
+    {
+        "icao24": "a9d74a",
+        "callsign": "N733MG",
+        "country": "United States",
+        "velocity": 35.0,
+        "altitude": 1066.8
+    },
+    {
+        "icao24": "a6aafc",
+        "callsign": "GJS4382",
+        "country": "United States",
+        "velocity": 205.01,
+        "altitude": 6675.12
+    },
+    {
+        "icao24": "a89c1e",
+        "callsign": "N654FL",
+        "country": "United States",
+        "velocity": 51.26,
+        "altitude": 1379.22
+    },
+    {
+        "icao24": "c055c6",
+        "callsign": "JZA547",
+        "country": "Canada",
+        "velocity": 4.89,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "c042d7",
+        "callsign": "Unknown",
+        "country": "Canada",
+        "velocity": 0.73,
+        "altitude": 45.72
+    },
+    {
+        "icao24": "a866c7",
+        "callsign": "RPA4809",
+        "country": "United States",
+        "velocity": 181.1,
+        "altitude": 4229.1
+    },
+    {
+        "icao24": "a65c62",
+        "callsign": "N509LJ",
+        "country": "United States",
+        "velocity": 119.41,
+        "altitude": 9608.82
+    },
+    {
+        "icao24": "a3a0ca",
+        "callsign": "UAL215T",
+        "country": "United States",
+        "velocity": 220.6,
+        "altitude": 10972.8
+    },
+    {
+        "icao24": "a74847",
+        "callsign": "MVJ57",
+        "country": "United States",
+        "velocity": 186.68,
+        "altitude": 13746.48
+    },
+    {
+        "icao24": "a3fbc7",
+        "callsign": "N356HA",
+        "country": "United States",
+        "velocity": 53.13,
+        "altitude": 342.9
+    },
+    {
+        "icao24": "a24591",
+        "callsign": "UAL1044",
+        "country": "United States",
+        "velocity": 216.09,
+        "altitude": 9707.88
+    },
+    {
+        "icao24": "aca971",
+        "callsign": "KAPT241",
+        "country": "United States",
+        "velocity": 54.2,
+        "altitude": 289.56
+    },
+    {
+        "icao24": "ab399c",
+        "callsign": "N822PP",
+        "country": "United States",
+        "velocity": 44.59,
+        "altitude": 335.28
+    },
+    {
+        "icao24": "a62825",
+        "callsign": "UAL2831",
+        "country": "United States",
+        "velocity": 232.1,
+        "altitude": 9867.9
+    },
+    {
+        "icao24": "a960a9",
+        "callsign": "EAL9521",
+        "country": "United States",
+        "velocity": 246.42,
+        "altitude": 11163.3
+    },
+    {
+        "icao24": "a5f581",
+        "callsign": "UAL2145",
+        "country": "United States",
+        "velocity": 229.15,
+        "altitude": 8900.16
+    },
+    {
+        "icao24": "a5e246",
+        "callsign": "N4788D",
+        "country": "United States",
+        "velocity": 40.57,
+        "altitude": 1287.78
+    },
+    {
+        "icao24": "c0457f",
+        "callsign": "AIE753",
+        "country": "Canada",
+        "velocity": 232.1,
+        "altitude": 9456.42
+    },
+    {
+        "icao24": "c0582b",
+        "callsign": "ACA813",
+        "country": "Canada",
+        "velocity": 237.04,
+        "altitude": 12512.04
+    },
+    {
+        "icao24": "ad9a71",
+        "callsign": "CFS7701",
+        "country": "United States",
+        "velocity": 4.89,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "a7deb9",
+        "callsign": "RFS723",
+        "country": "United States",
+        "velocity": 31.09,
+        "altitude": 220.98
+    },
+    {
+        "icao24": "a16d89",
+        "callsign": "SKW3381",
+        "country": "United States",
+        "velocity": 164.37,
+        "altitude": 4137.66
+    },
+    {
+        "icao24": "a231a6",
+        "callsign": "SKW3695",
+        "country": "United States",
+        "velocity": 81.8,
+        "altitude": 731.52
+    },
+    {
+        "icao24": "a867a2",
+        "callsign": "N6400Q",
+        "country": "United States",
+        "velocity": 50.15,
+        "altitude": 1310.64
+    },
+    {
+        "icao24": "a591a4",
+        "callsign": "UPS2941",
+        "country": "United States",
+        "velocity": 269.11,
+        "altitude": 12580.62
+    },
+    {
+        "icao24": "a2dd88",
+        "callsign": "N284HB",
+        "country": "United States",
+        "velocity": 112.1,
+        "altitude": 4091.94
+    },
+    {
+        "icao24": "c1fc53",
+        "callsign": "CCG251",
+        "country": "Canada",
+        "velocity": 43.98,
+        "altitude": 1562.1
+    },
+    {
+        "icao24": "adc7aa",
+        "callsign": "N9871K",
+        "country": "United States",
+        "velocity": 49.44,
+        "altitude": 617.22
+    },
+    {
+        "icao24": "abaa0e",
+        "callsign": "SWA2869",
+        "country": "United States",
+        "velocity": 219.73,
+        "altitude": 8999.22
+    },
+    {
+        "icao24": "a9d86c",
+        "callsign": "RPA3648",
+        "country": "United States",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "icao24": "c030f7",
+        "callsign": "ACA141",
+        "country": "Canada",
+        "velocity": 225.39,
+        "altitude": 8900.16
     }
 ]

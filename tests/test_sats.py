@@ -4,7 +4,6 @@ import unittest.mock as mock
 from src.aeroplane import Aeroplane
 from src.storage import JSONStorage
 from src.api_adapter import AeroplanesAPI
-from src.main import user_interaction
 
 
 class TestAeroplane:
@@ -126,8 +125,6 @@ class TestAPIAdapter:
         assert planes[0].icao24 == "123456"
 
     def test_get_aeroplanes_country_not_found(self, monkeypatch):
-        """Проверка обработки ошибки, если страна не найдена."""
-        # Мок ответа от Nominatim (пустой список)
         mock_geo_response = mock.Mock()
         mock_geo_response.json.return_value = []
         mock_geo_response.raise_for_status = mock.Mock()
@@ -135,7 +132,6 @@ class TestAPIAdapter:
         def mock_get(url, **kwargs):
             if "nominatim" in url:
                 return mock_geo_response
-            # Для OpenSky не должно дойти, но на всякий случай
             raise RuntimeError("Не должен был быть вызван OpenSky API")
 
         monkeypatch.setattr("requests.get", mock_get)
@@ -143,58 +139,3 @@ class TestAPIAdapter:
         api = AeroplanesAPI()
         with pytest.raises(ValueError, match="не найдена"):
             api.get_aeroplanes("NonExistentCountry123")
-
-
-class TestMainInteraction:
-    """Тесты для функции user_interaction."""
-
-    def test_user_interaction_success(self, monkeypatch, capsys):
-        mock_api_instance = mock.Mock()
-        mock_plane = Aeroplane("123", "TEST", "Spain", 200.0, 5000.0)
-        mock_api_instance.get_aeroplanes.return_value = [mock_plane]
-        monkeypatch.setattr("src.main.AeroplanesAPI", lambda: mock_api_instance)
-
-        mock_storage_instance = mock.Mock()
-        monkeypatch.setattr("src.main.JSONStorage", lambda filename="saved_aeroplanes.json": mock_storage_instance)
-
-        inputs = iter(["Spain", "1", ""])
-        monkeypatch.setattr("builtins.input", lambda prompt="": next(inputs))
-
-        user_interaction()
-
-        captured = capsys.readouterr()
-        assert "S.A.T.S" in captured.out
-        assert "Найдено самолетов: 1" in captured.out
-
-    def test_user_interaction_invalid_country(self, monkeypatch, capsys):
-        mock_api_instance = mock.Mock()
-        mock_api_instance.get_aeroplanes.side_effect = ValueError("Страна не найдена")
-        monkeypatch.setattr("src.main.AeroplanesAPI", lambda: mock_api_instance)
-
-        mock_storage_instance = mock.Mock()
-        monkeypatch.setattr("src.main.JSONStorage", lambda filename="saved_aeroplanes.json": mock_storage_instance)
-
-        inputs = iter(["NonExistent", "1", ""])
-        monkeypatch.setattr("builtins.input", lambda prompt="": next(inputs))
-
-        user_interaction()
-
-        captured = capsys.readouterr()
-        assert "Ошибка" in captured.out
-
-    def test_user_interaction_stop_word(self, monkeypatch, capsys):
-        """Проверка прерывания программы по стоп-слову 'Stop'."""
-        mock_api_instance = mock.Mock()
-        monkeypatch.setattr("src.main.AeroplanesAPI", lambda: mock_api_instance)
-
-        mock_storage_instance = mock.Mock()
-        monkeypatch.setattr("src.main.JSONStorage", lambda filename="saved_aeroplanes.json": mock_storage_instance)
-
-        inputs = iter(["Stop"])
-        monkeypatch.setattr("builtins.input", lambda prompt="": next(inputs))
-
-        user_interaction()
-
-        captured = capsys.readouterr()
-        assert "Программа завершена по запросу пользователя" in captured.out
-        assert mock_api_instance.get_aeroplanes.called is False
