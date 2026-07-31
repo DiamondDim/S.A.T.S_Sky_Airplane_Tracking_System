@@ -1,5 +1,7 @@
 # S.A.T.S - Sky Airplane Tracking System (PostgreSQL Edition)
 
+![S.A.T.S Logo](assets/logo.png)
+
 Система отслеживания самолетов в реальном времени с использованием API OpenSky Network, Nominatim и базы данных PostgreSQL.
 
 ## 📋 Описание
@@ -27,6 +29,8 @@
 
 ```text
 S.A.T.S_Sky_Airplane_Tracking_System/
+├── assets/
+│   └── logo.png
 ├── src/
 │   ├── __init__.py
 │   ├── aeroplane.py       # Класс для представления самолета (модель)
